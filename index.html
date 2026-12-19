@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng lóng và từ viết tắt</title>
+<meta name="claude:search" content="Bài học tiếng Việt cho người nước ngoài về tiếng lóng và từ viết tắt khi nhắn tin (ko, đc, j, mn, chill, toang, xịn xò), có tin nhắn mẫu, ghi chú cách dùng và bài tập có đáp án, giải thích và bản dịch tiếng Anh. Có phần luyện đánh vần theo nhóm vần (ai, ao, au, ay…), dấu thanh, âm đầu và bảng ghép tiếng. Chữ to, có nút phóng to từng thẻ, chế độ trình chiếu và toàn màn hình. Vietnamese slang and texting abbreviations lesson, phonics and spelling practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16111c);--ink:light-dark(#1f1726,#f6eef3);--mut:light-dark(#5b5064,#bcafc4);--br:#d9345a;--brd:light-dark(#b0244a,#ff8aa5);--deep:#2a1b3d;--hl:#ffd23f;--card:light-dark(#fff,#211a29);--line:light-dark(#eadde4,#3b2f45);--soft:light-dark(#fdf0f4,#2b1f30);--ok:light-dark(#137a3e,#62d692);--okb:light-dark(#e3f6ea,#183626);--bad:light-dark(#c0262d,#ff8080);--badb:light-dark(#fde6e6,#3d1f22);--z:1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:calc(18px * var(--z));scroll-padding-top:9rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.55 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--br);outline-offset:2px}
+h1,h2,h3,h4{line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 1rem}.scroll{overflow-x:auto}
+mark{color:#1f1726;padding:0 .14em;border-radius:.25em}mark.ab{background:var(--hl)}mark.sl{background:#ffc2d1;color:#6d0b27}
+.btn{min-height:44px;border:0;border-radius:.75rem;background:var(--br);color:#fff;font-weight:700;padding:.5rem 1.05rem;display:inline-flex;align-items:center;gap:.45rem}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}.btn.big{font-size:1.25rem;padding:.6rem 1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}.chip{min-height:44px;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:.3rem 1rem;font-weight:600}.chip[aria-pressed=true]{background:var(--br);border-color:var(--br);color:#fff}
+.en{color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-block:.5rem;flex-wrap:wrap}
+.brand small{display:block;font-size:.72rem;opacity:.8}.brand b{font-size:1.05rem}
+.tools{display:flex;align-items:center;gap:.35rem}
+.tools button{min-height:44px;min-width:44px;border:1px solid #ffffff55;background:#ffffff14;border-radius:.6rem;font-weight:800;padding:0 .7rem;color:#fff;display:inline-flex;align-items:center;gap:.4rem}
+#zv{min-width:3.1em;text-align:center;font-size:.85rem}
+.tabs{display:flex;gap:.4rem;padding-bottom:.6rem}
+.tabs button{flex:none;border:0;border-radius:.8rem;background:#ffffff18;color:#fff;padding:.4rem .9rem;text-align:left;min-height:44px}
+.tabs b{display:block;font-size:.95rem}.tabs small{display:block;font-size:.7rem;opacity:.75}
+.tabs button[aria-selected=true]{background:var(--hl);color:#1f1726}
+@media(max-width:560px){.fsb span{display:none}}
+</style>
+<header class="top">
+  <div class="wrap bar">
+    <div class="brand"><small>Learn Vietnamese with Hà</small><b>Tiếng lóng &amp; từ viết tắt</b></div>
+    <div class="tools">
+      <button id="zm" aria-label="Chữ nhỏ hơn · Smaller text">A−</button><span id="zv">100%</span><button id="zp" aria-label="Chữ to hơn · Bigger text">A+</button>
+      <button id="fs" class="fsb"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Toàn màn hình</span></button>
+    </div>
+  </div>
+  <nav class="wrap tabs scroll" id="tabs" aria-label="Các phần của bài">
+    <button data-t="khoi-dong"><b>Khởi động</b><small>Warm-up</small></button>
+    <button data-t="viet-tat"><b>Từ viết tắt</b><small>Abbreviations</small></button>
+    <button data-t="tieng-long"><b>Tiếng lóng</b><small>Slang</small></button>
+    <button data-t="tin-nhan"><b>Tin nhắn</b><small>Chat reading</small></button>
+    <button data-t="cach-dung"><b>Cách dùng</b><small>When to use</small></button>
+    <button data-t="danh-van"><b>Đánh vần</b><small>Spelling &amp; reading</small></button>
+    <button data-t="bai-tap"><b>Bài tập</b><small>Exercises</small></button>
+    <button data-t="tong-ket"><b>Tổng kết</b><small>Review</small></button>
+  </nav>
+</header>
+
+<main>
+<style>
+.pane{display:none;padding-bottom:3rem}.pane.on{display:block}
+.ph{padding:1.6rem 0 1rem}.ph h2{font-size:2.1rem;font-weight:800}.ph p{margin:.35rem 0 0;max-width:62ch}
+.hero{background:var(--br);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;padding-block:2rem 2.4rem;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(2.2rem,5vw,3.2rem);font-weight:800;line-height:1.05}
+.hero p{font-size:1.15rem;max-width:34ch;margin:.8rem 0 1.2rem}
+.lvl{display:inline-block;background:#ffffff26;border-radius:999px;padding:.2rem .8rem;font-size:.85rem;font-weight:600;margin-bottom:.8rem}
+.hero .btn{background:var(--hl);color:#1f1726;font-size:1.1rem}
+.phone{background:#fff;color:#1f1726;border-radius:1.6rem;padding:1.1rem;box-shadow:0 1rem 2.5rem #0004;display:flex;flex-direction:column;gap:.55rem;border:6px solid var(--deep)}
+.phone .nm{font-size:.8rem;font-weight:700;color:#7a6b84;text-align:center;border-bottom:1px solid #eee;padding-bottom:.5rem}
+.bub{max-width:86%;padding:.55rem .9rem;border-radius:1.1rem 1.1rem 1.1rem .3rem;background:#f2eaf1;font-size:1.15rem}
+.bub.me{align-self:flex-end;background:var(--deep);color:#fff;border-radius:1.1rem 1.1rem .3rem 1.1rem}
+.sec{margin:1.8rem 0}.sec h3{font-size:1.45rem;font-weight:800;margin-bottom:.7rem}
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem;padding:0;margin:0;list-style:none}
+.obj li{background:var(--soft);border-radius:1rem;padding:.9rem 1rem;font-weight:600}.obj li span{display:block;font-weight:400;color:var(--mut);font-size:.9rem}
+.big{position:relative;background:var(--card);border:3px solid var(--line);border-radius:1.3rem;padding:1.4rem 1.4rem 1.2rem}
+.big .msgbig{font-size:2.1rem;font-weight:800;line-height:1.3;padding-right:3rem}
+.rev{margin-top:.8rem;display:none}.rev.on{display:block}.rev b{font-size:1.3rem}
+.disc{counter-reset:d;padding:0;list-style:none;display:grid;gap:.6rem}
+.disc li{background:var(--card);border:2px solid var(--line);border-radius:1rem;padding:.8rem 1rem;font-size:1.15rem}
+.disc li span{display:block;font-size:.95rem;color:var(--mut)}
+.road{display:flex;flex-wrap:wrap;gap:.5rem}
+.road button{flex:1 1 9rem;min-height:64px;border:2px solid var(--line);background:var(--card);border-radius:1rem;font-weight:700;text-align:left;padding:.6rem .9rem}
+.road small{display:block;font-weight:400;color:var(--mut)}
+.zb{position:absolute;top:.5rem;right:.5rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--brd);display:grid;place-items:center}
+</style>
+
+<section class="pane" id="p-khoi-dong">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="lvl">Trình độ A2–B1 · Level A2–B1</span>
+        <h1>Tiếng lóng &amp; từ viết tắt</h1>
+        <p>Đọc hiểu tin nhắn của người Việt trẻ — và luyện đánh vần cho chắc. <br><span style="opacity:.85">Read Vietnamese text messages, and learn to spell out every syllable.</span></p>
+        <button class="btn big" data-go="viet-tat">Bắt đầu học · Start</button>
+      </div>
+      <div class="phone" aria-label="Tin nhắn mẫu">
+        <div class="nm">Nhóm “Hội cà phê”</div>
+        <div class="bub" data-mark>Mn ơi, hnay đi cà phê chill ko?</div>
+        <div class="bub me" data-mark>Đc đó! Mấy h z?</div>
+        <div class="bub" data-mark>3h nha. Quán mới xịn xò lắm!</div>
+        <div class="bub me" data-mark>Oki, gét gô!</div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="sec">
+      <h3>Mục tiêu bài học <small class="en" style="font-size:.9rem;font-weight:400">Lesson goals</small></h3>
+      <ul class="obj">
+        <li>Đọc hiểu 25 từ viết tắt hay gặp<span>Read 25 common texting abbreviations</span></li>
+        <li>Hiểu và dùng 18 từ lóng của giới trẻ<span>Understand and use 18 youth slang words</span></li>
+        <li>Biết khi nào nên và không nên dùng<span>Know when to use them — and when not to</span></li>
+        <li>Đánh vần âm đầu, vần và dấu thanh<span>Spell out initials, rhymes and tones</span></li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h3>Bạn đọc được tin nhắn này không?</h3>
+      <p class="en" style="margin-top:-.4rem">Can you read this message? Guess first, then check.</p>
+      <div class="big">
+        <button class="zb" data-z="wu" data-i="0" aria-label="Phóng to · Enlarge"></button>
+        <div class="msgbig" data-mark>Mn ơi, hnay k đi đc r. Sr nha!</div>
+        <button class="btn ghost" id="wuBtn" style="margin-top:.9rem">Xem đáp án · Show answer</button>
+        <div class="rev" id="wuRev"><b>Mọi người ơi, hôm nay không đi được rồi. Xin lỗi nha!</b><p class="en" style="margin:.3rem 0 0">Hey everyone, I can’t go today. Sorry!</p></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>Cùng nói chuyện <small class="en" style="font-size:.9rem;font-weight:400">Let’s talk</small></h3>
+      <ol class="disc">
+        <li>Bạn có hay nhắn tin bằng tiếng Việt không? Với ai?<span>Do you often text in Vietnamese? Who with?</span></li>
+        <li>Trong tiếng của bạn, người ta viết tắt khi nhắn tin không? Cho ví dụ.<span>Do people abbreviate when texting in your language? Give examples (lol, u, thx…).</span></li>
+        <li>Theo bạn, vì sao người trẻ thích dùng tiếng lóng?<span>Why do you think young people love slang?</span></li>
+      </ol>
+    </div>
+    <div class="sec">
+      <h3>Lộ trình <small class="en" style="font-size:.9rem;font-weight:400">Lesson path</small></h3>
+      <div class="road">
+        <button data-go="viet-tat">Từ viết tắt<small>25 thẻ · 25 cards</small></button>
+        <button data-go="tieng-long">Tiếng lóng<small>18 thẻ · 18 cards</small></button>
+        <button data-go="tin-nhan">Tin nhắn<small>Đọc hội thoại · Read a chat</small></button>
+        <button data-go="cach-dung">Cách dùng<small>Khi nào dùng · When to use</small></button>
+        <button data-go="danh-van">Đánh vần<small>Vần, dấu, âm đầu · Phonics</small></button>
+        <button data-go="bai-tap">Bài tập<small>9 phần · 9 sets</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1rem}
+.card{position:relative;background:var(--card);border:2px solid var(--line);border-radius:1.1rem;padding:1.1rem 1.1rem 1rem}
+.c1{font-size:2.4rem;font-weight:800;line-height:1.15;padding-right:2.8rem}
+.c2{font-size:1.45rem;font-weight:800;color:var(--brd);margin-top:.25rem;line-height:1.2}
+.ex{margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.ex p{margin:.15rem 0}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;padding:.12rem .6rem;background:var(--soft);color:var(--brd);margin-top:.5rem}
+.tag.pos{background:var(--okb);color:var(--ok)}.tag.neg{background:var(--badb);color:var(--bad)}
+.grid.cover .rv{visibility:hidden}.grid.cover .card{cursor:pointer}.grid.cover .card.show .rv{visibility:visible}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.6rem;margin:0 0 1.2rem}
+.legend div{background:var(--soft);border-radius:.9rem;padding:.6rem .8rem;font-size:.92rem}.legend b{display:block;font-size:1rem}
+.toggle{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font-weight:600;cursor:pointer}
+.toggle input{width:22px;height:22px;accent-color:var(--br)}
+.note{font-size:.9rem;color:var(--mut);margin-top:.4rem}
+</style>
+<section class="pane" id="p-viet-tat">
+  <div class="wrap">
+    <div class="ph"><h2>Từ viết tắt</h2><p>Đọc to dạng viết tắt, rồi nói dạng đầy đủ. Bấm kính lúp để phóng to từng thẻ.<br><span class="en">Read the short form, then say the full form. Tap the magnifier to enlarge a card.</span></p></div>
+    <div class="legend">
+      <div><b>Chữ cái đầu</b>First letters: <mark class="ab">mn</mark> = mọi người</div>
+      <div><b>Bỏ bớt chữ</b>Letters dropped: <mark class="ab">đc</mark> = được</div>
+      <div><b>Kiểu gõ Telex</b>Telex keys: <mark class="ab">cx</mark> = c-u-n-g-<u>x</u></div>
+      <div><b>Đọc gần giống</b>Sounds alike: <mark class="ab">j</mark> = gì</div>
+      <div><b>Từ tiếng Anh</b>From English: <mark class="ab">tks</mark> = cảm ơn</div>
+    </div>
+    <div class="ctl">
+      <div class="chips" id="abF"></div>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center"><label class="toggle"><input type="checkbox" id="abC"> Che nghĩa · Hide meanings</label><button class="btn" id="abP">Trình chiếu · Present</button></div>
+    </div>
+    <div class="grid" id="abG"></div>
+  </div>
+</section>
+
+<section class="pane" id="p-tieng-long">
+  <div class="wrap">
+    <div class="ph"><h2>Tiếng lóng</h2><p>Từ lóng thay đổi rất nhanh — đây là những từ người trẻ dùng nhiều trên mạng và khi nói chuyện.<br><span class="en">Slang changes fast — these are words young people use a lot online and in speech.</span></p></div>
+    <div class="ctl">
+      <div class="chips" id="slF"></div>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center"><label class="toggle"><input type="checkbox" id="slC"> Che nghĩa · Hide meanings</label><button class="btn" id="slP">Trình chiếu · Present</button></div>
+    </div>
+    <div class="grid" id="slG"></div>
+  </div>
+</section>
+
+<style>
+.chatw{max-width:46rem;margin:0 auto;background:var(--soft);border-radius:1.6rem;padding:1rem 1rem 1.3rem}
+.chathd{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.4rem}
+.msg{display:flex;flex-direction:column;align-items:flex-start;margin:.8rem 0}.msg.me{align-items:flex-end}
+.who{font-size:.82rem;color:var(--mut);margin:0 .6rem .15rem;font-weight:600}
+.mb{background:var(--card);border:2px solid var(--line);border-radius:1.2rem 1.2rem 1.2rem .35rem;padding:.7rem 1rem;max-width:92%;font-size:1.35rem;line-height:1.45}
+.msg.me .mb{background:var(--deep);color:#fff;border-color:var(--deep);border-radius:1.2rem 1.2rem .35rem 1.2rem}
+.mf,.me2{display:none;font-size:1.02rem;margin-top:.45rem;padding-top:.45rem;border-top:1px dashed #9996}
+.me2{font-style:italic;opacity:.85}
+.mb.f .mf,.mb.e .me2,.chatw.allf .mf,.chatw.alle .me2{display:block}
+.mact{display:flex;gap:.3rem;margin-top:.25rem}
+.mact button{min-height:40px;border:0;background:transparent;color:var(--brd);font-weight:700;font-size:.85rem;padding:0 .5rem;border-radius:.5rem}
+.keyline{display:flex;gap:1rem;flex-wrap:wrap;font-size:.92rem;margin:.6rem 0 0}
+</style>
+<section class="pane" id="p-tin-nhan">
+  <div class="wrap">
+    <div class="ph"><h2>Tin nhắn nhóm</h2><p>Đọc tin nhắn trong nhóm chat của Lan, Minh và Tuấn. Bấm “Đầy đủ” để xem bản viết đầy đủ, “English” để xem bản dịch.<br><span class="en">Read the group chat. Tap “Đầy đủ” for the full Vietnamese, “English” for the translation.</span></p></div>
+    <div class="chatw" id="chatW">
+      <div class="chathd"><b>Nhóm “Hội cà phê”</b><div style="display:flex;gap:.4rem;flex-wrap:wrap"><button class="chip" id="chF" aria-pressed="false">Tất cả bản đầy đủ</button><button class="chip" id="chE" aria-pressed="false">All English</button></div></div>
+      <div id="chatL"></div>
+      <div class="keyline"><span><mark class="ab">vàng</mark> = từ viết tắt · abbreviation</span><span><mark class="sl">hồng</mark> = tiếng lóng · slang</span><span>Q1 = Quận 1 (District 1)</span></div>
+    </div>
+    <p style="text-align:center;margin-top:1.2rem"><button class="btn" data-go="bai-tap" data-set="5">Làm câu hỏi đọc hiểu · Comprehension questions</button></p>
+  </div>
+</section>
+
+<style>
+.lights{display:grid;gap:.8rem}
+.light{display:grid;grid-template-columns:5.5rem minmax(0,1fr);border-radius:1.1rem;overflow:hidden;border:2px solid var(--line);background:var(--card)}
+.light .dot{display:grid;place-items:center;font-weight:800;color:#fff;font-size:1rem;text-align:center;padding:.5rem}
+.light .tx{padding:.9rem 1rem}.light .tx b{font-size:1.2rem}.light .tx p{margin:.25rem 0 0}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem}
+.tips div{background:var(--soft);border-radius:1rem;padding:1rem}.tips b{display:block;font-size:1.1rem;margin-bottom:.2rem}
+</style>
+<section class="pane" id="p-cach-dung">
+  <div class="wrap">
+    <div class="ph"><h2>Khi nào dùng?</h2><p>Từ viết tắt và tiếng lóng làm tin nhắn thân mật, vui vẻ — nhưng dùng sai chỗ sẽ bị coi là thiếu lịch sự.<br><span class="en">Abbreviations and slang sound friendly and fun — in the wrong place they sound rude.</span></p></div>
+    <div class="lights">
+      <div class="light"><div class="dot" style="background:#1d8a4b">Nên<br>OK</div><div class="tx"><b>Bạn bè, nhóm chat, mạng xã hội</b><p>Nhắn bạn thân, nhóm lớp, bình luận ảnh, story. <span class="en">Friends, group chats, comments, stories.</span></p><p><mark class="ab">Ae</mark> ơi, tối nay đá bóng <mark class="ab">ko</mark>?</p></div></div>
+      <div class="light"><div class="dot" style="background:#d99a00">Cẩn thận<br>Careful</div><div class="tx"><b>Đồng nghiệp, người mới quen</b><p>Dùng ít, chọn từ dễ hiểu (ok, tks). Chờ xem người kia viết thế nào. <span class="en">Colleagues, new acquaintances: use a little, mirror how they write.</span></p></div></div>
+      <div class="light"><div class="dot" style="background:#c0262d">Không<br>Not OK</div><div class="tx"><b>Thầy cô, sếp, khách hàng, người lớn tuổi, bài thi, email</b><p>Viết đầy đủ, thêm “ạ”. <span class="en">Teachers, bosses, customers, older people, exams and emails: write in full and add “ạ”.</span></p><p>Cô ơi, mai em không đi học được ạ.</p></div></div>
+    </div>
+    <div class="sec">
+      <h3>Mẹo đọc từ viết tắt <small class="en" style="font-size:.9rem;font-weight:400">Reading tips</small></h3>
+      <div class="tips">
+        <div><b>1. Nhìn chữ đầu</b>Hầu hết giữ chữ cái đầu của mỗi tiếng: <mark class="ab">ntn</mark> = như thế nào. <span class="en">Most keep the first letter of each syllable.</span></div>
+        <div><b>2. Nghĩ đến Telex</b>Chữ cuối là phím dấu: s = sắc, f = huyền, r = hỏi, x = ngã, j = nặng. <mark class="ab">ns</mark> = n-o-i-<u>s</u> = nói. <span class="en">The last letter can be a Telex tone key.</span></div>
+        <div><b>3. Đọc to lên</b><mark class="ab">j</mark> nghe như “gì”, <mark class="ab">z</mark> nghe như “vậy” (giọng miền Nam: “dậy”). <span class="en">Say it aloud — it often sounds like the word.</span></div>
+        <div><b>4. Dựa vào ngữ cảnh</b><mark class="ab">bn</mark> có thể là “bạn” hoặc “bao nhiêu”; <mark class="ab">kb</mark> là “kết bạn” hoặc “không biết”. <span class="en">Some have two meanings — read the whole sentence.</span></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>Lưu ý <small class="en" style="font-size:.9rem;font-weight:400">Good to know</small></h3>
+      <div class="tips">
+        <div><b>Miền Nam</b>“không” thường nói “hông”, viết <mark class="ab">hk</mark>, <mark class="ab">hông</mark>. <span class="en">In the South, “không” often sounds like “hông”.</span></div>
+        <div><b>Đừng dùng quá nhiều</b>Một tin nhắn toàn chữ viết tắt rất khó đọc, kể cả với người Việt. <span class="en">Too many abbreviations make a message hard to read, even for Vietnamese.</span></div>
+        <div><b>Từ có thể làm người khác buồn</b>“trẻ trâu” là lời chê — đừng gọi thẳng ai như vậy. <span class="en">“trẻ trâu” is an insult; don’t call someone that.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.formula{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem;background:var(--soft);border-radius:1.3rem;padding:1.2rem;position:relative}
+.fbx{background:var(--card);border:3px solid var(--line);border-radius:1rem;padding:.5rem 1rem;text-align:center;min-width:5.5rem}
+.fbx span{display:block;font-size:2.6rem;font-weight:800;line-height:1.1}.fbx small{color:var(--mut);font-size:.78rem}
+.fbx.res{border-color:var(--br)}.fbx.res span{color:var(--brd)}
+.formula i{font-style:normal;font-size:2rem;font-weight:800;color:var(--mut)}
+.say{text-align:center;font-size:1.5rem;font-weight:700;margin:.8rem 0 0}
+.spn{margin:1.4rem 0 1rem}
+.vc .c1{font-size:3rem}.vs{font-size:1.2rem;font-weight:700;color:var(--brd);margin:.2rem 0 .5rem}
+.ws{display:flex;flex-wrap:wrap;gap:.35rem}
+.w{min-height:44px;border:2px solid var(--line);background:var(--bg);border-radius:.7rem;padding:.2rem .7rem;font-size:1.2rem;font-weight:700;text-align:left;line-height:1.2}
+.w small{display:block;font-size:.72rem;font-weight:400;color:var(--mut)}
+.spk{margin-top:.6rem;min-height:44px;border:0;background:var(--soft);color:var(--brd);font-weight:700;border-radius:.7rem;padding:.3rem .8rem;display:inline-flex;align-items:center;gap:.4rem}
+.gnote{background:var(--soft);border-radius:1rem;padding:.8rem 1rem;margin:0 0 1rem;font-size:1.02rem}
+.pairs{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1rem}
+.pair{display:flex;align-items:center;gap:.6rem;border:2px dashed var(--br);border-radius:1rem;padding:.5rem .9rem;font-size:1.3rem;font-weight:800}
+.pair small{display:block;font-size:.75rem;font-weight:400;color:var(--mut)}.pair i{font-style:normal;color:var(--bad)}
+.tc{width:70px;height:46px;color:var(--brd)}
+.bld{display:grid;gap:1rem}
+.brow h4{font-size:1.1rem;margin-bottom:.5rem}.brow h4 small{font-weight:400;color:var(--mut)}
+.bchip{min-height:48px;min-width:48px;border:2px solid var(--line);background:var(--card);border-radius:.8rem;font-size:1.2rem;font-weight:700;padding:.2rem .7rem}
+.bchip[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+:root[data-theme=dark] .bchip[aria-pressed=true]{background:var(--br);border-color:var(--br)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bchip[aria-pressed=true]{background:var(--br);border-color:var(--br)}}
+.bchip:disabled{opacity:.3;cursor:not-allowed}
+.bout{position:relative;background:var(--card);border:3px solid var(--br);border-radius:1.3rem;padding:1.2rem;text-align:center}
+.bout .bf{font-size:1.3rem;color:var(--mut);font-weight:700}
+.bout .bw{font-size:clamp(3.5rem,12vw,6rem);font-weight:800;line-height:1.1;color:var(--brd)}
+.bout .bs{font-size:1.4rem;font-weight:700}
+.bwarn{background:light-dark(#fff6d6,#3a3214);border-radius:.8rem;padding:.5rem .8rem;margin:.6rem auto 0;max-width:40rem;font-size:.95rem}
+</style>
+<section class="pane" id="p-danh-van">
+  <div class="wrap">
+    <div class="ph"><h2>Đánh vần</h2><p>Nói được nhưng đọc chưa tốt? Đánh vần giúp bạn đọc mọi chữ tiếng Việt: âm đầu + vần + dấu thanh = tiếng.<br><span class="en">Can speak but not read well yet? Spelling out lets you read any Vietnamese word: initial + rhyme + tone = syllable.</span></p></div>
+    <div class="formula">
+      <button class="zb" data-z="fm" data-i="0" aria-label="Phóng to · Enlarge"></button>
+      <div class="fbx"><span>b</span><small>âm đầu · initial</small></div><i>+</i>
+      <div class="fbx"><span>ao</span><small>vần · rhyme</small></div><i>+</i>
+      <div class="fbx"><span>´</span><small>dấu sắc · tone</small></div><i>=</i>
+      <div class="fbx res"><span>báo</span><small>tiếng · syllable</small></div>
+    </div>
+    <p class="say">bờ – ao – bao – sắc – báo</p>
+    <div class="chips spn" id="spT">
+      <button class="chip" data-sp="van">Vần · Rhymes</button>
+      <button class="chip" data-sp="thanh">Dấu thanh · Tones</button>
+      <button class="chip" data-sp="phu-am">Âm đầu · Initials</button>
+      <button class="chip" data-sp="ghep">Ghép tiếng · Build a word</button>
+      <button class="chip" data-sp="tu-bai">Từ trong bài · Lesson words</button>
+    </div>
+    <div id="sp-van" class="sp">
+      <div class="chips" id="vG" style="margin-bottom:1rem"></div>
+      <div id="vB"></div>
+    </div>
+    <div id="sp-thanh" class="sp">
+      <div class="gnote">Tiếng Việt có 6 thanh. Cùng một chữ “ma”, đổi dấu là đổi nghĩa! Bấm vào thẻ để nghe.<br><span class="en">Vietnamese has 6 tones. Change the mark, change the meaning. Tap a card to listen.</span></div>
+      <div class="grid" id="tnG"></div>
+      <div class="sec"><h3>Dấu đặt ở đâu? <small class="en" style="font-size:.9rem;font-weight:400">Where does the mark go?</small></h3>
+        <div class="tips">
+          <div><b>1. Chữ có mũ, móc</b>Đặt trên ă, â, ê, ô, ơ, ư: tiếng, người, muốn. <span class="en">On the vowel with a hat or hook.</span></div>
+          <div><b>2. Có âm cuối</b>Đặt trên nguyên âm cuối cùng: toán, xoáy → (oa + n) toán. <span class="en">With a final consonant: on the last vowel.</span></div>
+          <div><b>3. Không có âm cuối</b>Đặt trên nguyên âm đầu: mía, múa, mái. <span class="en">With no final consonant: on the first vowel.</span></div>
+          <div><b>4. Vần cuối p, t, c, ch</b>Chỉ có dấu sắc hoặc nặng: hát, học, sạch. <span class="en">Rhymes ending in p, t, c, ch take only sắc or nặng.</span></div>
+        </div>
+      </div>
+    </div>
+    <div id="sp-phu-am" class="sp">
+      <div class="gnote">Khi đánh vần, phụ âm đọc với “ờ”: b = bờ, ch = chờ. Ba cặp cần nhớ: <b>c/k</b>, <b>g/gh</b>, <b>ng/ngh</b> — dùng k, gh, ngh trước e, ê, i.<br><span class="en">Consonants are named with “ờ”. Use k, gh, ngh before e, ê, i.</span></div>
+      <div class="grid" id="csG"></div>
+      <p class="note">Miền Bắc: d, gi, r đọc giống nhau; s/x và ch/tr cũng gần giống. Viết vẫn khác nhau! · In the North d, gi, r sound alike, but are still spelled differently.</p>
+    </div>
+    <div id="sp-ghep" class="sp">
+      <div class="gnote">Chọn âm đầu, vần và dấu — xem tiếng được tạo ra và cách đánh vần. Tiếng không có nghĩa vẫn là bài luyện đọc tốt!<br><span class="en">Pick an initial, a rhyme and a tone to build a syllable. Even nonsense syllables are good reading practice.</span></div>
+      <div class="bld">
+        <div class="brow"><h4>1. Âm đầu <small>Initial</small></h4><div class="chips" id="bI"></div></div>
+        <div class="brow"><h4>2. Vần <small>Rhyme</small></h4><div class="chips" id="bG" style="margin-bottom:.5rem"></div><div class="chips" id="bR"></div></div>
+        <div class="brow"><h4>3. Dấu thanh <small>Tone</small></h4><div class="chips" id="bT"></div></div>
+        <div class="bout" id="bO"></div>
+      </div>
+    </div>
+    <div id="sp-tu-bai" class="sp">
+      <div class="gnote">Đánh vần những tiếng trong bài: từ lóng và dạng đầy đủ của từ viết tắt.<br><span class="en">Spell out syllables from this lesson: slang words and the full forms of abbreviations.</span></div>
+      <div class="grid" id="lwG"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.exhead{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin:1.2rem 0 .4rem}
+.exhead h3{font-size:1.5rem;font-weight:800}
+.score{font-weight:800;font-size:1.1rem;background:var(--soft);border-radius:999px;padding:.35rem 1rem}
+.q{background:var(--card);border:2px solid var(--line);border-radius:1.1rem;padding:1.1rem;margin:1rem 0}
+.qn{font-size:.85rem;font-weight:700;color:var(--mut)}
+.qt{font-size:1.4rem;font-weight:600;margin:.3rem 0 .8rem;line-height:1.4}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem}
+.opt{min-height:54px;border:2px solid var(--line);background:var(--bg);border-radius:.8rem;font-size:1.2rem;font-weight:600;padding:.5rem .8rem;text-align:left}
+.opt[aria-checked=true]{border-color:var(--br);background:var(--soft)}
+.opt.right{border-color:var(--ok);background:var(--okb)}.opt.wrong{border-color:var(--bad);background:var(--badb)}
+.qa{margin-top:.8rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.fb{margin-top:.8rem;border-radius:.9rem;padding:.9rem 1rem;background:var(--soft)}.fb p{margin:.35rem 0}
+.fbh{font-weight:800;font-size:1.25rem}.fbh.ok{color:var(--ok)}.fbh.bad{color:var(--bad)}
+.fb .ans{font-size:1.2rem}
+.typ input{width:100%;font-size:1.35rem;padding:.6rem .8rem;border:2px solid var(--line);border-radius:.8rem;background:var(--bg);min-height:54px}
+.vk{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}
+.k{min-width:46px;min-height:46px;border:2px solid var(--line);background:var(--card);border-radius:.6rem;font-size:1.1rem;font-weight:700;padding:0 .4rem}
+.k small{font-size:.65rem;font-weight:400;display:block;color:var(--mut)}
+</style>
+<section class="pane" id="p-bai-tap">
+  <div class="wrap">
+    <div class="ph"><h2>Bài tập</h2><p>Chọn hoặc gõ đáp án rồi bấm “Kiểm tra”. Bạn sẽ thấy câu đầy đủ, bản dịch tiếng Anh và lời giải thích.<br><span class="en">Choose or type an answer, then press Check to see the full sentence, its English translation and an explanation.</span></p></div>
+    <div class="chips" id="exS"></div>
+    <div id="exB"></div>
+  </div>
+</section>
+
+<style>
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem}
+.sum div{background:var(--soft);border-radius:1rem;padding:1rem}.sum b{display:block;font-size:1.15rem;margin-bottom:.3rem}
+textarea{width:100%;min-height:8rem;font-size:1.25rem;padding:.8rem;border:2px solid var(--line);border-radius:1rem;background:var(--card)}
+.found{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}.found span{background:var(--soft);border-radius:.6rem;padding:.25rem .6rem}
+.chk{display:flex;gap:.7rem;align-items:flex-start;padding:.6rem 0;border-bottom:1px solid var(--line);font-size:1.1rem;cursor:pointer}
+.chk input{width:24px;height:24px;flex:none;margin-top:.2rem;accent-color:var(--br)}
+.chk span{display:block;font-size:.9rem;color:var(--mut)}
+footer{background:var(--deep);color:#fff;text-align:center;padding:1.2rem;font-size:.85rem}
+</style>
+<section class="pane" id="p-tong-ket">
+  <div class="wrap">
+    <div class="ph"><h2>Tổng kết</h2><p>Ôn lại những điều quan trọng và thử viết một tin nhắn của riêng bạn.<br><span class="en">Review the key points and write a message of your own.</span></p></div>
+    <div class="sum">
+      <div><b>5 cách viết tắt</b>Chữ đầu (mn) · bỏ bớt chữ (đc) · Telex (cx) · đọc gần giống (j) · tiếng Anh (tks).</div>
+      <div><b>Tiếng lóng hay dùng</b>chill, xịn xò, đỉnh, toang, cạn lời, thả thính, gấu, sống ảo, khum…</div>
+      <div><b>Đúng chỗ, đúng người</b>Bạn bè: thoải mái. Thầy cô, sếp, email: viết đầy đủ + “ạ”.</div>
+      <div><b>Đánh vần</b>Âm đầu + vần + dấu = tiếng. bờ – ao – bao – sắc – báo.</div>
+    </div>
+    <div class="sec">
+      <h3>Thử thách: viết tin nhắn <small class="en" style="font-size:.9rem;font-weight:400">Challenge</small></h3>
+      <p>Viết tin nhắn rủ bạn đi chơi. Dùng ít nhất <b>3 từ viết tắt</b> và <b>2 từ lóng</b>.<br><span class="en">Write a message inviting a friend out. Use at least 3 abbreviations and 2 slang words.</span></p>
+      <textarea id="chal" placeholder="Mn ơi…" aria-label="Tin nhắn của bạn · Your message"></textarea>
+      <div class="qa"><button class="btn" id="chalC">Kiểm tra · Check</button><button class="btn ghost" id="chalS">Xem bài mẫu · Sample answer</button></div>
+      <div id="chalR"></div>
+      <div class="rev" id="chalM" style="background:var(--soft);border-radius:1rem;padding:1rem">
+        <p style="font-size:1.25rem;margin:0" data-mark>Mn ơi, hnay mình nhọ quá, mất đt r. Ét o ét! Tối nay ai rảnh đi ăn vs mình ko? Quán bún chả gần trường mlem lắm.</p>
+        <p style="margin:.6rem 0 0"><b>Đầy đủ:</b> Mọi người ơi, hôm nay mình xui quá, mất điện thoại rồi. Cứu với! Tối nay ai rảnh đi ăn với mình không? Quán bún chả gần trường ngon lắm.</p>
+        <p class="en" style="margin:.4rem 0 0"><b>English:</b> Hey everyone, I’m so unlucky today, I lost my phone. Help! Is anyone free to eat with me tonight? The bún chả place near school is really yummy.</p>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>Tự đánh giá <small class="en" style="font-size:.9rem;font-weight:400">Can-do checklist</small></h3>
+      <label class="chk"><input type="checkbox" id="c1"><div>Tôi đọc hiểu tin nhắn có từ viết tắt.<span>I can read messages with abbreviations.</span></div></label>
+      <label class="chk"><input type="checkbox" id="c2"><div>Tôi hiểu 10 từ lóng và biết khi nào dùng.<span>I understand 10 slang words and when to use them.</span></div></label>
+      <label class="chk"><input type="checkbox" id="c3"><div>Tôi biết khi nào không nên viết tắt.<span>I know when not to abbreviate.</span></div></label>
+      <label class="chk"><input type="checkbox" id="c4"><div>Tôi đánh vần được các vần ai, ao, au, ay, an, ang, anh…<span>I can spell rhymes like ai, ao, au, ay, an, ang, anh…</span></div></label>
+      <label class="chk"><input type="checkbox" id="c5"><div>Tôi viết đúng c/k, g/gh, ng/ngh.<span>I spell c/k, g/gh, ng/ngh correctly.</span></div></label>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>Learn Vietnamese with Hà</footer>
+
+<style>
+.ov{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}.ov[hidden]{display:none}
+.ovbar{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.5rem 1rem;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.ovbar>div{display:flex;gap:.4rem;flex-wrap:wrap}
+#ovc{font-weight:700;color:var(--mut)}
+.ovb{flex:1;overflow:auto;display:grid;place-items:center;padding:1rem 1.5rem;text-align:center}
+.ovnav{display:flex;justify-content:space-between;padding:.6rem 1rem;border-top:2px solid var(--line)}
+.z1{font-size:clamp(3.5rem,16vmin,13rem);font-weight:800;line-height:1.08}
+.z2{font-size:clamp(2rem,8vmin,6rem);font-weight:800;color:var(--brd);margin-top:.15em;line-height:1.15}
+.z3{font-size:clamp(1.2rem,4vmin,2.6rem);color:var(--mut);margin-top:.3em}
+.z4{font-size:clamp(1.3rem,4.6vmin,3rem);margin:.7em auto 0;max-width:28ch;line-height:1.35}
+.z5{font-size:clamp(1rem,3.2vmin,2rem);color:var(--mut);margin-top:.4em}
+.zws{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em;margin-top:.6em;font-size:clamp(1.4rem,5vmin,3.4rem);font-weight:800}
+.zws span{border:3px solid var(--line);border-radius:.4em;padding:.1em .45em}.zws small{display:block;font-size:.4em;font-weight:400;color:var(--mut)}
+.ztc{width:min(40vmin,260px);height:auto;color:var(--brd)}
+#toast{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--deep);color:#fff;padding:.7rem 1.1rem;border-radius:.8rem;z-index:80;max-width:min(92vw,34rem);font-size:.95rem;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
+</style>
+<div id="ov" class="ov" hidden role="dialog" aria-modal="true" aria-label="Phóng to · Enlarged view">
+  <div class="ovbar"><span id="ovc"></span><div><button class="btn ghost" id="ovs">Nghe · Listen</button><button class="btn ghost" id="ovf">Toàn màn hình</button><button class="btn" id="ovx">Đóng · Close</button></div></div>
+  <div class="ovb" id="ovb"></div>
+  <div class="ovnav"><button class="btn big ghost" id="ovp">‹ Trước</button><button class="btn big" id="ovn">Sau ›</button></div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem("hv-slang-"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("hv-slang-"+k,JSON.stringify(v))}catch(e){}}};
+const ZI='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+const SI='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const zb=(k,i)=>`<button class="zb" data-z="${k}" data-i="${i}" aria-label="Phóng to · Enlarge">${ZI}</button>`;
+
+/* ---------- DATA ---------- */
+const AG=[["dau","Chữ cái đầu"],["bot","Bỏ bớt chữ"],["telex","Kiểu gõ Telex"],["am","Đọc gần giống"],["anh","Từ tiếng Anh"]];
+const ABBR=[
+["ko · k","không","no / not","bot","Tối nay k đi đc.","Tối nay không đi được.","I can’t go tonight."],
+["đc · dc","được","can / OK / be able to","bot","Mai 8h đc ko?","Mai 8 giờ được không?","Is 8 o’clock tomorrow OK?"],
+["j","gì","what","am","Bạn đang làm j?","Bạn đang làm gì?","What are you doing?"],
+["vs","với","with","telex","Đi ăn vs mình ko?","Đi ăn với mình không?","Want to go eat with me?"],
+["r","rồi","already / done","dau","Mình tới r.","Mình tới rồi.","I’m here already."],
+["z · v","vậy","so / like that","am","Sao z?","Sao vậy?","What’s wrong? / Why?"],
+["cx","cũng","also / too","telex","Mình cx thích.","Mình cũng thích.","I like it too."],
+["ns","nói","to say / to talk","telex","Lát ns sau nha.","Lát nói sau nha.","Let’s talk later."],
+["bít","biết","to know","am","Mình k bít.","Mình không biết.","I don’t know."],
+["mn","mọi người","everyone","dau","Chào mn!","Chào mọi người!","Hi everyone!"],
+["ny","người yêu","boyfriend / girlfriend","dau","Bạn có ny chưa?","Bạn có người yêu chưa?","Do you have a boyfriend or girlfriend?"],
+["ae","anh em","guys / bros","dau","Ae ơi, tối nay đá bóng nhé!","Anh em ơi, tối nay đá bóng nhé!","Guys, let’s play football tonight!"],
+["bn","bao nhiêu (hoặc: bạn)","how much / how many (or: you)","dau","Cái này bn tiền?","Cái này bao nhiêu tiền?","How much is this?"],
+["ntn","như thế nào","how / what … like","dau","Phim đó ntn?","Phim đó như thế nào?","How was that movie?"],
+["sn","sinh nhật","birthday","dau","Chúc mừng sn bạn!","Chúc mừng sinh nhật bạn!","Happy birthday!"],
+["đt","điện thoại","phone","dau","Đt mình hết pin r.","Điện thoại mình hết pin rồi.","My phone’s battery is dead."],
+["kb","kết bạn (hoặc: không biết)","add as a friend (or: don’t know)","dau","Kb Zalo vs mình nhé.","Kết bạn Zalo với mình nhé.","Add me on Zalo."],
+["t7 · cn","thứ Bảy · chủ nhật","Saturday · Sunday","dau","Hẹn t7 nhé.","Hẹn thứ Bảy nhé.","See you on Saturday."],
+["trc","trước","before / first","bot","Mình về trc nha.","Mình về trước nha.","I’m heading home first."],
+["hnay","hôm nay","today","bot","Hnay mệt quá.","Hôm nay mệt quá.","I’m so tired today."],
+["lm","làm","to do / to work","bot","Đang lm bài tập.","Đang làm bài tập.","I’m doing homework."],
+["h","giờ","o’clock / hour","anh","Mấy h gặp?","Mấy giờ gặp?","What time shall we meet?"],
+["ib","nhắn tin riêng (inbox)","DM / private message","anh","Ai cần thì ib mình nhé.","Ai cần thì nhắn tin riêng cho mình nhé.","If you need it, DM me."],
+["tks · sr","cảm ơn · xin lỗi","thanks · sorry","anh","Tks bạn nhiều! Sr mình tới muộn.","Cảm ơn bạn nhiều! Xin lỗi mình tới muộn.","Thanks a lot! Sorry I’m late."],
+["oki · ok","được, đồng ý","okay","anh","Oki, hẹn mai nha.","Được, hẹn mai nha.","Okay, see you tomorrow."]
+];
+const TONEL={pos:"Tích cực · positive",neg:"Tiêu cực · negative",neu:"Trung tính · neutral"};
+const SLANG=[
+["chill","thư giãn, thoải mái","to relax; laid-back","pos","Cuối tuần đi cà phê chill thôi.","Let’s just chill at a café this weekend.","Mượn từ tiếng Anh."],
+["xịn xò","rất tốt, sang, chất lượng","fancy, high-quality, cool","pos","Điện thoại mới của bạn xịn xò quá!","Your new phone is so fancy!","Nói ngắn: “xịn”."],
+["đỉnh của chóp","tuyệt nhất, giỏi nhất","the very best, top-tier","pos","Bạn hát đỉnh của chóp luôn!","Your singing is absolutely top-tier!","Nói ngắn: “đỉnh”."],
+["hết nước chấm","quá mức, không thể hơn","beyond words, extremely","neu","Món này ngon hết nước chấm!","This dish is unbelievably good!","Đứng sau tính từ, khen hoặc chê đều được."],
+["mlem","ngon, hấp dẫn","yummy, mouth-watering","pos","Bánh này nhìn mlem quá!","This cake looks so yummy!","Mô phỏng tiếng ăn ngon."],
+["toang","hỏng rồi, thất bại","ruined, doomed, it’s over","neg","Quên làm bài tập rồi, toang!","I forgot my homework — I’m doomed!",""],
+["nhọ","xui xẻo","unlucky","neg","Hôm nay nhọ thật, mất ví rồi.","So unlucky today, I lost my wallet.",""],
+["còn cái nịt","mất hết, không còn gì","lost everything, totally broke","neg","Đi mua sắm xong, mình còn cái nịt.","After shopping, I’m totally broke.","Nghĩa đen: chỉ còn cái thắt lưng."],
+["ét o ét","cứu với!","help! (SOS)","neg","Ét o ét! Mai thi mà chưa học gì!","Help! Exam tomorrow and I haven’t studied!","Đọc chữ S-O-S theo kiểu Việt."],
+["cạn lời","không biết nói gì nữa","speechless","neg","Bạn ấy đến muộn hai tiếng, mình cạn lời.","She came two hours late — I’m speechless.",""],
+["thả thính","tán tỉnh, gợi ý tình cảm","to flirt, to drop hints","neu","Anh ấy hay thả thính các bạn nữ.","He often flirts with the girls.","Thính = mồi câu cá (fishing bait)."],
+["crush","người mình thích thầm","a crush","neu","Crush của mình vừa nhắn tin!","My crush just texted me!",""],
+["gấu","người yêu","boyfriend / girlfriend (lit. bear)","neu","Tối nay mình đi chơi với gấu.","Tonight I’m going out with my partner.",""],
+["sống ảo","chụp ảnh đẹp để đăng mạng","living for social media, posing for photos","neu","Đi Đà Lạt chủ yếu để sống ảo.","Going to Đà Lạt mostly for Instagram photos.",""],
+["khum","không (nói dễ thương)","no (cute way)","neu","Mình khum biết đâu.","I don’t know~","Cách nói nũng nịu của “không”."],
+["lầy","nghịch, hay đùa","silly, cheeky, always joking","neu","Nhóm bạn mình lầy lắm.","My friend group is super silly.",""],
+["gét gô","đi thôi!","let’s go!","pos","Xong việc rồi, gét gô đi ăn!","Work’s done — let’s go eat!","Đọc “let’s go” theo kiểu Việt."],
+["trẻ trâu","hành động trẻ con, hay gây gổ","immature, childish behavior","neg","Cãi nhau trên mạng trẻ trâu lắm.","Arguing online is so immature.","Lời chê — đừng gọi thẳng ai là “trẻ trâu”."]
+];
+const CHAT=[
+["Lan","Mn ơi, cuối tuần này đi cà phê chill ko?","Mọi người ơi, cuối tuần này đi cà phê thư giãn không?","Hey everyone, want to chill at a café this weekend?"],
+["Minh","Đc đó! Mấy h z?","Được đó! Mấy giờ vậy?","Sounds good! What time?"],
+["Lan","8h sáng t7 nhé. Quán mới ở Q1, xịn xò lắm.","8 giờ sáng thứ Bảy nhé. Quán mới ở Quận 1, rất đẹp và sang.","8 a.m. on Saturday. It’s a new café in District 1 — really fancy."],
+["Tuấn","Mình cx muốn đi mà sáng t7 phải lm r. Toang!","Mình cũng muốn đi mà sáng thứ Bảy phải làm việc rồi. Hỏng rồi!","I want to go too, but I have to work on Saturday morning. I’m doomed!"],
+["Lan","Ko sao, chiều đc ko? 3h nhé?","Không sao, buổi chiều được không? 3 giờ nhé?","No problem — is the afternoon OK? 3 o’clock?"],
+["Tuấn","Oki, 3h đc! Tks Lan, đỉnh thật!","Được, 3 giờ được! Cảm ơn Lan, tuyệt quá!","Okay, 3 o’clock works! Thanks Lan, you’re the best!"],
+["Minh","Nhớ sạc đầy đt để sống ảo nha mn :))","Nhớ sạc đầy điện thoại để chụp ảnh đăng mạng nha mọi người :))","Remember to charge your phones for social-media photos, everyone :))"],
+["Lan","Minh lầy quá! Hẹn mn chiều t7 nha.","Minh nghịch quá! Hẹn mọi người chiều thứ Bảy nha.","Minh, you’re so silly! See you all on Saturday afternoon."]
+];
+
+/* phonics */
+const TN=["ngang","huyền","sắc","hỏi","ngã","nặng"];
+const TT={a:"àáảãạ",ă:"ằắẳẵặ",â:"ầấẩẫậ",e:"èéẻẽẹ",ê:"ềếểễệ",i:"ìíỉĩị",o:"òóỏõọ",ô:"ồốổỗộ",ơ:"ờớởỡợ",u:"ùúủũụ",ư:"ừứửữự",y:"ỳýỷỹỵ"};
+const VW="aăâeêioôơuưy";
+const TONES=[
+["a","ma","ghost","Giọng đều, không lên không xuống","level, flat","M6 16H54"],
+["à","mà","but","Giọng đi xuống nhẹ","gently falling","M6 16L54 30"],
+["á","má","mom (South) / cheek","Giọng đi lên","rising","M6 26L54 6"],
+["ả","mả","grave","Giọng xuống rồi lên","dips, then rises","M6 18Q28 40 54 14"],
+["ã","mã","code; horse (Sino-Viet)","Giọng đi lên, ngắt ở giữa","rising with a break","M6 22L26 14M34 24L54 4"],
+["ạ","mạ","rice seedling","Giọng xuống thấp, ngắn, nặng","low, short, heavy","M6 22L38 36"]
+];
+const CONS=[["b","bờ","bà","grandmother"],["c","cờ","cá","fish","trước a, ă, â, o, ô, ơ, u, ư"],["ch","chờ","chó","dog"],["d","dờ","da","skin"],["đ","đờ","đi","to go"],["g","gờ","gà","chicken","trước a, ă, â, o, ô, ơ, u, ư"],["gh","gờ","ghế","chair","chỉ trước e, ê, i"],["gi","giờ","gió","wind"],["h","hờ","hoa","flower"],["k","cờ","kem","ice cream","chỉ trước e, ê, i, y"],["kh","khờ","khế","star fruit"],["l","lờ","lá","leaf"],["m","mờ","mẹ","mother"],["n","nờ","nước","water"],["ng","ngờ","ngủ","to sleep","trước a, ă, â, o, ô, ơ, u, ư"],["ngh","ngờ","nghe","to listen","chỉ trước e, ê, i"],["nh","nhờ","nhà","house"],["p","pờ","pin","battery","ít dùng ở đầu từ"],["ph","phờ","phở","phở noodle soup"],["qu","quờ","quà","gift","q luôn đi với u"],["r","rờ","rau","vegetables"],["s","sờ","sữa","milk"],["t","tờ","tôm","shrimp"],["th","thờ","thịt","meat"],["tr","trờ","trà","tea"],["v","vờ","vé","ticket"],["x","xờ","xe","vehicle"]];
+const INAME={};CONS.forEach(c=>INAME[c[0]]=c[1]);
+const VG=[
+{id:"don",t:"Nguyên âm",n:"12 nguyên âm đơn. ă và â không đứng một mình — luôn có âm cuối: ăn, ân.",en:"12 single vowels. ă and â never stand alone.",it:[["a","cá:fish|ba:three"],["e","xe:vehicle|mẹ:mother"],["ê","ghế:chair|về:to return"],["i","đi:to go|bí:pumpkin"],["y","ý:idea|Mỹ:America"],["o","bò:cow|to:big"],["ô","tô:bowl|cô:aunt, teacher"],["ơ","bơ:butter, avocado|chờ:to wait"],["u","thu:autumn|ngủ:to sleep"],["ư","thư:letter|từ:word"]],pr:[["to","big","tô","bowl"],["tô","bowl","tơ","silk"]]},
+{id:"a",t:"a",n:"Vần với a. Chú ý ao ≠ au, ai ≠ ay, an ≠ ang ≠ anh.",en:"Rhymes with a. Watch ao vs au, ai vs ay, an vs ang vs anh.",it:[["ai","hai:two|tai:ear|mai:tomorrow"],["ao","cao:tall|sao:star, why|chào:hello"],["au","sau:after|rau:vegetables|cháu:grandchild"],["ay","tay:hand|bay:to fly|hay:interesting"],["am","cam:orange|làm:to do|tám:eight"],["an","bàn:table|bạn:friend|bán:to sell"],["ang","sáng:morning|làng:village|vàng:yellow, gold"],["anh","anh:older brother|xanh:blue, green|bánh:cake"],["ap","tháp:tower|đáp:to answer|sạp:market stall"],["at","hát:to sing|mát:cool|bát:bowl"],["ac","các:(plural)|bác:uncle|nhạc:music"],["ach","sách:book|sạch:clean|khách:guest"]],pr:[["sao","star / why","sau","after"],["hai","two","hay","interesting"],["bàn","table","bàng","almond tree"]]},
+{id:"ă",t:"ă",n:"ă là a ngắn, luôn có âm cuối: m, n, ng, p, t, c.",en:"ă is a short a and always has a final consonant.",it:[["ăm","năm:five, year|tắm:to bathe|chăm:hard-working"],["ăn","ăn:to eat|khăn:towel|cắn:to bite"],["ăng","trắng:white|nắng:sunny|măng:bamboo shoot"],["ăp","gặp:to meet|cặp:school bag|sắp:about to"],["ăt","mắt:eye|cắt:to cut|tắt:to turn off"],["ăc","mặc:to wear|bắc:north|chắc:sure"]],pr:[["ăn","to eat","an","safe, peaceful"]]},
+{id:"â",t:"â",n:"â (có mũ) đọc gần “ơ” ngắn. Luôn có âm cuối.",en:"â sounds like a short “ơ” and always has an ending.",it:[["âu","đâu:where|câu:sentence|dâu:strawberry"],["ây","đây:here|mây:cloud|giây:second"],["âm","nấm:mushroom|cấm:to forbid|sâm:ginseng"],["ân","chân:leg, foot|cần:to need|bận:busy"],["âng","tầng:floor|vâng:yes (polite)|nâng:to lift"],["âp","tập:to practise|lập:to set up|nấp:to hide"],["ât","mật:honey|đất:soil|nhất:most, first"],["âc","bậc:step|gấc:gac fruit|nấc:hiccup"]],pr:[["sau","after","sâu","deep"],["tay","hand","tây","west"],["cắn","to bite","cần","to need"]]},
+{id:"e",t:"e",n:"Vần với e. Trước e viết k, gh, ngh: kem, ghét, nghèo.",en:"Rhymes with e. Before e write k, gh, ngh.",it:[["eo","mèo:cat|kẹo:candy|nghèo:poor"],["em","em:younger sibling|kem:ice cream|xem:to watch"],["en","đen:black|quen:familiar|khen:to praise"],["eng","kẻng:bell|xẻng:shovel"],["ep","dép:sandals|đẹp:beautiful|kẹp:clip"],["et","mét:metre|ghét:to hate|hét:to shout"]],pr:[["em","younger sibling","êm","soft, smooth"]]},
+{id:"ê",t:"ê",n:"Vần với ê (có mũ).",en:"Rhymes with ê.",it:[["êu","kêu:to call|nếu:if|sếu:crane"],["êm","đêm:night|thêm:to add|mềm:soft"],["ên","tên:name|lên:to go up|quên:to forget"],["ênh","bệnh:illness|lệnh:order|kênh:channel"],["êp","bếp:kitchen|xếp:to arrange|nếp:sticky rice"],["êt","Tết:Lunar New Year|mệt:tired|hết:out of, over"],["êch","ếch:frog|lệch:crooked"]],pr:[]},
+{id:"i",t:"i",n:"Vần với i. Chú ý in ≠ inh.",en:"Rhymes with i. Watch in vs inh.",it:[["ia","bia:beer|mía:sugar cane|chia:to divide"],["iu","chịu:to bear|dịu:gentle|xíu:a little"],["im","tim:heart|kim:needle|chim:bird"],["in","tin:news|pin:battery|xin:to ask for"],["inh","xinh:pretty|kính:glasses|mình:I, me"],["ip","kịp:in time|nhịp:rhythm"],["it","ít:a little|thịt:meat|mít:jackfruit"],["ich","thích:to like|lịch:calendar|xích:chain"]],pr:[["xin","to ask for","xinh","pretty"]]},
+{id:"iê",t:"iê",n:"iê đọc lướt như “ia”. Không có âm đầu viết yê: yêu, yên. Không có âm cuối viết ia: bia.",en:"iê glides like “ia”. With no initial it is written yê; with no ending it is written ia.",it:[["iêu","nhiều:many|tiêu:pepper, to spend|hiểu:to understand"],["iêm","tiêm:to inject|kiếm:to look for|hiếm:rare"],["iên","tiền:money|biển:sea|điện:electricity"],["iêng","tiếng:language, sound|riêng:private|miếng:piece"],["iêp","tiếp:to continue|nghiệp:career"],["iêt","biết:to know|viết:to write|Việt:Vietnam"],["iêc","việc:work, job|tiếc:to regret|xiếc:circus"],["yêu","yêu:to love|yếu:weak"]],pr:[]},
+{id:"o",t:"o",n:"Vần với o. Phân biệt o – ô – ơ.",en:"Rhymes with o. Tell o, ô and ơ apart.",it:[["oi","đói:hungry|nói:to speak|mỏi:tired (body)"],["om","nhóm:group|xóm:neighbourhood|đóm:firefly"],["on","ngon:delicious|con:child|còn:still"],["ong","xong:done|trong:in|bóng:ball"],["op","họp:meeting|góp:to contribute|cọp:tiger"],["ot","ngọt:sweet|hót:to sing (bird)|rót:to pour"],["oc","học:to study|đọc:to read|tóc:hair"]],pr:[["ong","bee","ông","grandfather"],["bò","cow","bờ","bank, edge"]]},
+{id:"ô",t:"ô",n:"Vần với ô (có mũ).",en:"Rhymes with ô.",it:[["ôi","tôi:I|rồi:already|đôi:pair"],["ôm","tôm:shrimp|hôm:day|ôm:to hug"],["ôn","ôn:to review|hôn:to kiss|khôn:clever"],["ông","ông:grandfather|không:no|sông:river"],["ôp","hộp:box|lốp:tyre|xốp:spongy"],["ôt","một:one|tốt:good|bột:flour"],["ôc","ốc:snail|gốc:root|cốc:cup"]],pr:[]},
+{id:"ơ",t:"ơ",n:"Vần với ơ (có móc).",en:"Rhymes with ơ.",it:[["ơi","ơi:hey|trời:sky|chơi:to play"],["ơm","cơm:rice|thơm:fragrant|bờm:mane"],["ơn","ơn:gratitude|sơn:paint|lớn:big"],["ơp","lớp:class|chớp:lightning"],["ơt","ớt:chilli|bớt:to reduce|vợt:racket"]],pr:[]},
+{id:"u",t:"u",n:"Vần với u.",en:"Rhymes with u.",it:[["ua","mua:to buy|cua:crab|chua:sour"],["ui","vui:happy|núi:mountain|túi:bag"],["um","chùm:bunch|khum:no (slang)|hùm:tiger"],["un","bún:rice noodles|giun:worm|cún:puppy"],["ung","chung:together|cùng:with|dùng:to use"],["up","giúp:to help|búp:bud|chụp:to take (photo)"],["ut","bút:pen|phút:minute|hút:to suck"],["uc","lúc:moment|cúc:button, daisy|chúc:to wish"]],pr:[["mua","to buy","mưa","rain"]]},
+{id:"uô",t:"uô",n:"uô đọc lướt như “ua”. Không có âm cuối viết ua: mua.",en:"uô glides like “ua”; with no ending it is written ua.",it:[["uôi","muối:salt|chuối:banana|tuổi:age"],["uôm","buồm:sail|nhuộm:to dye"],["uôn","muốn:to want|buồn:sad|luôn:always"],["uông","uống:to drink|xuống:to go down|chuông:bell"],["uôt","chuột:mouse|suốt:all through"],["uôc","thuốc:medicine|cuộc:(event)|buộc:to tie"]],pr:[]},
+{id:"ư",t:"ư",n:"Vần với ư (có móc).",en:"Rhymes with ư.",it:[["ưa","mưa:rain|chưa:not yet|dưa:melon"],["ưi","gửi:to send|ngửi:to smell"],["ưu","cứu:to rescue|hưu:retired|cừu:sheep"],["ưng","trứng:egg|đứng:to stand|lưng:back"],["ưt","nứt:to crack|mứt:candied fruit"],["ưc","sức:strength|mức:level|thức:to stay awake"]],pr:[]},
+{id:"ươ",t:"ươ",n:"ươ đọc lướt như “ưa”. Dấu đặt trên ơ: người, nước.",en:"ươ glides like “ưa”. The tone mark goes on ơ.",it:[["ươi","người:person|mười:ten|cười:to laugh"],["ươu","rượu:alcohol|hươu:deer"],["ươm","bướm:butterfly|gươm:sword"],["ươn","vườn:garden|lươn:eel|mượn:to borrow"],["ương","đường:road, sugar|trường:school|thương:to love"],["ươp","cướp:to rob|ướp:to marinate"],["ươt","ướt:wet|lướt:to scroll|vượt:to overcome"],["ươc","nước:water|bước:step|trước:before"]],pr:[]},
+{id:"oa",t:"oa · uy · uâ",n:"o, u ở đầu vần đọc lướt như “w”: hoa = h + oa, tuần = t + uân.",en:"o and u at the start of a rhyme glide like “w”.",it:[["oa","hoa:flower|khoa:faculty|loa:speaker"],["oai","ngoài:outside|khoai:potato|loài:species"],["oay","xoay:to turn|xoáy:whirlpool"],["oan","toán:maths|ngoan:well-behaved|khoan:drill"],["oang","toang:ruined (slang)|hoang:wild|khoảng:about"],["oanh","doanh:business|khoanh:to circle"],["oat","thoát:to escape|hoạt:active"],["oac","khoác:to put on (jacket)|toạc:torn open"],["oach","hoạch:(kế hoạch) plan"],["oăn","xoăn:curly"],["oăc","hoặc:or"],["oe","khỏe:healthy|xòe:to spread|khoe:to show off"],["uy","tuy:although|huy:badge|thủy:water"],["uyên","chuyện:story|khuyên:to advise|thuyền:boat"],["uyêt","tuyết:snow|thuyết:theory"],["uynh","huynh:(phụ huynh) parent"],["uân","tuần:week|xuân:spring|huấn:to train"],["uât","thuật:(nghệ thuật) art|xuất:to export|luật:law"]],pr:[]}
+];
+const LW=[["x","in",5,"xịn xò = fancy"],["t","oang",0,"toang = ruined"],["kh","um",0,"khum = no (cute)"],["g","âu",2,"gấu = partner"],["th","a",3,"thả = to drop (thả thính)"],["th","inh",2,"thính = bait (thả thính)"],["đ","inh",3,"đỉnh = peak, the best"],["ch","op",2,"chóp = top (đỉnh của chóp)"],["nh","o",5,"nhọ = unlucky"],["l","ây",1,"lầy = silly"],["c","an",5,"cạn = run dry (cạn lời)"],["l","ơi",1,"lời = words (cạn lời)"],["s","ông",2,"sống = to live (sống ảo)"],["","ao",3,"ảo = virtual (sống ảo)"],["n","it",5,"nịt = belt (còn cái nịt)"],["ch","âm",2,"chấm = to dip (nước chấm)"],["kh","ông",0,"không = no (ko, k)"],["đ","ươc",5,"được = can, OK (đc)"],["r","ôi",1,"rồi = already (r)"],["v","ây",5,"vậy = so (z, v)"],["c","ung",4,"cũng = also (cx)"],["gi","i",1,"gì = what (j)"],["v","ơi",2,"với = with (vs)"],["ng","ươi",1,"người = person (mn)"],["tr","ươc",2,"trước = before (trc)"],["","iêu",0,"yêu = to love (ny)"]];
+
+/* ---------- PHONICS ENGINE ---------- */
+function toneRime(r,t){if(!t)return r;const L=[...r];let n=0;while(n<L.length&&VW.includes(L[n]))n++;const fin=n<L.length;let k=-1;
+ for(let i=0;i<n;i++)if("ăâêôơư".includes(L[i]))k=i;
+ if(k<0)k=fin?n-1:(n===3?1:0);
+ L[k]=TT[L[k]][t-1];return L.join("")}
+const front=/^[eêi]/;
+function build(init,rime,t){let I=init,R=rime,note="";
+ if(I==="c"&&front.test(R)){I="k";note="Trước e, ê, i phải viết k (không viết c). · Before e, ê, i we write k."}
+ else if(I==="k"&&!/^[eêiy]/.test(R)){I="c";note="k chỉ đứng trước e, ê, i, y — ở đây viết c. · k only goes before e, ê, i, y."}
+ else if(I==="g"&&front.test(R)){I="gh";note="Trước e, ê, i viết gh. · Before e, ê, i we write gh."}
+ else if(I==="gh"&&!front.test(R)){I="g";note="gh chỉ đứng trước e, ê, i — ở đây viết g. · gh only goes before e, ê, i."}
+ else if(I==="ng"&&front.test(R)){I="ngh";note="Trước e, ê, i viết ngh. · Before e, ê, i we write ngh."}
+ else if(I==="ngh"&&!front.test(R)){I="ng";note="ngh chỉ đứng trước e, ê, i — ở đây viết ng. · ngh only goes before e, ê, i."}
+ if(I==="qu"&&/^[ouư]/.test(R))return{bad:"qu không ghép với vần bắt đầu bằng o, u, ư. · qu can’t go before o, u, ư."};
+ if(!I&&/^iê/.test(R)){R="y"+R.slice(1);note="Không có âm đầu thì iê viết là yê: yêu, yên. · With no initial, iê is written yê."}
+ const tr=toneRime(R,t),gm=I==="gi"&&R[0]==="i";
+ return{I,R,note,w:gm?"g"+tr:I+tr,base:gm?"g"+R:I+R}}
+const FIN=[["ng","ngờ"],["nh","nhờ"],["ch","chờ"],["m","mờ"],["n","nờ"],["p","pờ"],["t","tờ"],["c","cờ"]];
+function vanSp(v){for(const[f,n]of FIN)if(v.length>f.length&&v.endsWith(f))return v.slice(0,-f.length)+" – "+n+" – "+v;
+ const L=[...v];if(L.length===1)return v;return L.slice(0,-1).join("")+" – "+L[L.length-1]+" – "+v}
+function spellOut(o,t){if(!o.I&&!t)return vanSp(o.R);const p=o.I?[INAME[o.I],o.R,o.base]:[o.R];if(t)p.push(TN[t],o.w);return p.join(" – ")}
+const isStop=r=>/(p|t|c|ch)$/.test(r);
+const KN={};
+VG.forEach(g=>g.it.forEach(([,ws])=>ws.split("|").forEach(x=>{const[a,b]=x.split(":");KN[a.toLowerCase()]=b})));
+CONS.forEach(c=>KN[c[2]]=c[3]);TONES.forEach(t=>KN[t[1]]=t[2]);
+const LWD=LW.map(([i,r,t,en])=>{const o=build(i,r,t);return Object.assign(o,{t,en,sp:spellOut(o,t)})});
+
+/* ---------- MARKING ---------- */
+const TOK={};ABBR.forEach((a,i)=>a[0].split(" · ").forEach(t=>TOK[t.toLowerCase()]="ab"));["q1","hk","hông","hok"].forEach(t=>TOK[t]="ab");
+SLANG.forEach(s=>TOK[s[0]]="sl");["đỉnh","xịn"].forEach(t=>TOK[t]="sl");
+const RX=new RegExp("(^|[^\\p{L}])("+Object.keys(TOK).sort((a,b)=>b.length-a.length).join("|")+")(?![\\p{L}])","giu");
+const mark=t=>esc(t).replace(RX,(m,a,b)=>a+'<mark class="'+(TOK[b.toLowerCase()]||"ab")+'">'+b+"</mark>");
+const fmt=t=>esc(t).replace(/\[\[(.+?)\]\]/g,'<mark class="ab">$1</mark>');
+
+/* ---------- UTIL ---------- */
+let tT;function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(tT);tT=setTimeout(()=>e.classList.remove("on"),3800)}
+let VO=[],warned=false;const lv=()=>{try{VO=speechSynthesis.getVoices()}catch(e){}};lv();try{speechSynthesis.onvoiceschanged=lv}catch(e){}
+function speak(t){if(!t)return;try{const u=new SpeechSynthesisUtterance(t);u.lang="vi-VN";const v=VO.find(v=>/^vi/i.test(v.lang));if(v)u.voice=v;else if(!warned){warned=true;toast("Máy này chưa có giọng đọc tiếng Việt nên phát âm có thể chưa chuẩn. · No Vietnamese voice on this device.")}u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast("Trình duyệt này không đọc được âm thanh. · Audio is not available here.")}}
+async function fsToggle(){try{const d=document;if(d.fullscreenElement||d.webkitFullscreenElement){await (d.exitFullscreen||d.webkitExitFullscreen).call(d)}else{const el=d.documentElement;await (el.requestFullscreen||el.webkitRequestFullscreen).call(el)}}catch(e){toast("Không mở được toàn màn hình ở đây. Hãy mở trang trong tab riêng, hoặc dùng nút kính lúp để phóng to. · Fullscreen isn’t allowed here — open the page in its own tab or use the magnifier.")}}
+function fsLabel(){const on=!!(document.fullscreenElement||document.webkitFullscreenElement);$("#fs span").textContent=on?"Thoát toàn màn hình":"Toàn màn hình";$("#ovf").textContent=on?"Thoát toàn màn hình":"Toàn màn hình"}
+document.addEventListener("fullscreenchange",fsLabel);document.addEventListener("webkitfullscreenchange",fsLabel);
+$("#fs").onclick=fsToggle;$("#ovf").onclick=fsToggle;
+
+/* zoom levels */
+const ZS=[.85,1,1.15,1.3,1.5,1.75,2,2.3];let zi=store.get("z",1);
+function setZ(i){zi=Math.max(0,Math.min(ZS.length-1,i));document.documentElement.style.setProperty("--z",ZS[zi]);$("#zv").textContent=Math.round(ZS[zi]*100)+"%";store.set("z",zi)}
+$("#zm").onclick=()=>setZ(zi-1);$("#zp").onclick=()=>setZ(zi+1);setZ(zi);
+
+/* ---------- TABS ---------- */
+const TABS=$$("#tabs button").map(b=>b.dataset.t);let cur="khoi-dong";
+function show(t){if(!TABS.includes(t))t="khoi-dong";cur=t;$$(".pane").forEach(p=>p.classList.toggle("on",p.id==="p-"+t));$$("#tabs button").forEach(b=>{b.setAttribute("aria-selected",b.dataset.t===t);if(b.dataset.t===t)b.scrollIntoView({block:"nearest",inline:"nearest"})});window.scrollTo(0,0)}
+function go(t){if(location.hash!=="#"+t){try{location.hash=t}catch(e){show(t)}}else show(t)}
+addEventListener("hashchange",()=>show(location.hash.slice(1)));
+$("#tabs").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.t)};
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){if(g.dataset.set)exSet=+g.dataset.set,renderSet();go(g.dataset.go)}});
+$$("[data-mark]").forEach(el=>el.innerHTML=mark(el.textContent));
+$$(".zb").forEach(b=>{if(!b.innerHTML.trim())b.innerHTML=ZI});
+$("#wuBtn").onclick=()=>$("#wuRev").classList.toggle("on");
+
+/* ---------- ABBR & SLANG ---------- */
+let abG="all",slG="all",ABV=ABBR,SLV=SLANG;
+$("#abF").innerHTML=[["all","Tất cả · All"]].concat(AG).map(g=>`<button class="chip" data-g="${g[0]}" aria-pressed="${g[0]==="all"}">${esc(g[1])}</button>`).join("");
+$("#slF").innerHTML=[["all","Tất cả · All"],["pos","Tích cực"],["neg","Tiêu cực"],["neu","Trung tính"]].map(g=>`<button class="chip" data-g="${g[0]}" aria-pressed="${g[0]==="all"}">${esc(g[1])}</button>`).join("");
+const agName=id=>(AG.find(g=>g[0]===id)||["",""])[1];
+function renderAb(){ABV=abG==="all"?ABBR:ABBR.filter(a=>a[3]===abG);
+ $("#abG").innerHTML=ABV.map((a,i)=>`<div class="card" data-say="${esc(a[1])}">${zb("ab",i)}<div class="c1"><mark class="ab">${esc(a[0])}</mark></div><div class="rv"><div class="c2">${esc(a[1])}</div><div class="en">${esc(a[2])}</div></div><div class="ex"><p>${mark(a[4])}</p><div class="rv"><p><b>${esc(a[5])}</b></p><p class="en">${esc(a[6])}</p></div></div><span class="tag">${esc(agName(a[3]))}</span></div>`).join("")}
+function renderSl(){SLV=slG==="all"?SLANG:SLANG.filter(s=>s[3]===slG);
+ $("#slG").innerHTML=SLV.map((s,i)=>`<div class="card" data-say="${esc(s[0])}">${zb("sl",i)}<div class="c1" style="font-size:2rem"><mark class="sl">${esc(s[0])}</mark></div><div class="rv"><div class="c2" style="font-size:1.2rem">${esc(s[1])}</div><div class="en">${esc(s[2])}</div></div><div class="ex"><p>${mark(s[4])}</p><div class="rv"><p class="en">${esc(s[5])}</p>${s[6]?`<p class="note">${esc(s[6])}</p>`:""}</div></div><span class="tag ${s[3]}">${esc(TONEL[s[3]])}</span></div>`).join("")}
+function chipGroup(box,fn){box.onclick=e=>{const b=e.target.closest(".chip");if(!b)return;$$(".chip",box).forEach(c=>c.setAttribute("aria-pressed",c===b));fn(b.dataset.g)}}
+chipGroup($("#abF"),g=>{abG=g;renderAb()});chipGroup($("#slF"),g=>{slG=g;renderSl()});
+$("#abC").onchange=e=>$("#abG").classList.toggle("cover",e.target.checked);
+$("#slC").onchange=e=>$("#slG").classList.toggle("cover",e.target.checked);
+for(const id of ["#abG","#slG"])$(id).addEventListener("click",e=>{if(e.target.closest(".zb"))return;const c=e.target.closest(".card");if(c&&$(id).classList.contains("cover"))c.classList.toggle("show")});
+$("#abP").onclick=()=>openZ("ab",0);$("#slP").onclick=()=>openZ("sl",0);
+renderAb();renderSl();
+
+/* ---------- CHAT ---------- */
+$("#chatL").innerHTML=CHAT.map((m,i)=>`<div class="msg${m[0]==="Lan"?" me":""}"><span class="who">${esc(m[0])}</span><div class="mb" id="m${i}">${mark(m[1])}<div class="mf">${esc(m[2])}</div><div class="me2">${esc(m[3])}</div></div><div class="mact"><button data-m="${i}" data-a="f">Đầy đủ</button><button data-m="${i}" data-a="e">English</button><button data-m="${i}" data-a="s">Nghe</button><button data-m="${i}" data-a="z">Phóng to</button></div></div>`).join("");
+$("#chatL").onclick=e=>{const b=e.target.closest("button[data-m]");if(!b)return;const i=+b.dataset.m,a=b.dataset.a;if(a==="s")speak(CHAT[i][2]);else if(a==="z")openZ("ch",i);else $("#m"+i).classList.toggle(a)};
+for(const[id,c]of[["#chF","allf"],["#chE","alle"]])$(id).onclick=e=>{const on=$("#chatW").classList.toggle(c);e.currentTarget.setAttribute("aria-pressed",on)};
+
+/* ---------- SPELLING ---------- */
+let spTab="van",vg="a";
+function showSp(t){spTab=t;$$("#spT .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.sp===t));$$(".sp").forEach(s=>s.hidden=s.id!=="sp-"+t)}
+$("#spT").onclick=e=>{const b=e.target.closest(".chip");if(b)showSp(b.dataset.sp)};
+$("#vG").innerHTML=VG.map(g=>`<button class="chip" data-v="${g.id}" aria-pressed="${g.id===vg}">${esc(g.t)}</button>`).join("");
+$("#vG").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;vg=b.dataset.v;$$("#vG .chip").forEach(c=>c.setAttribute("aria-pressed",c===b));renderV()};
+const words=ws=>ws.split("|").map(x=>x.split(":"));
+const curG=()=>VG.find(g=>g.id===vg);
+function renderV(){const g=curG();
+ $("#vB").innerHTML=`<div class="gnote">${esc(g.n)}<br><span class="en">${esc(g.en)}</span></div>`+
+ (g.pr.length?`<div class="pairs">${g.pr.map(p=>`<div class="pair"><button class="w" data-say="${esc(p[0])}">${esc(p[0])}<small>${esc(p[1])}</small></button><i>≠</i><button class="w" data-say="${esc(p[2])}">${esc(p[2])}<small>${esc(p[3])}</small></button></div>`).join("")}</div>`:"")+
+ `<div class="grid">${g.it.map(([v,ws],i)=>`<div class="card vc">${zb("vn",i)}<div class="c1">${esc(v)}</div><div class="vs">${esc(vanSp(v))}</div><div class="ws">${words(ws).map(([w,en])=>`<button class="w" data-say="${esc(w)}">${esc(w)}<small>${esc(en)}</small></button>`).join("")}</div><button class="spk" data-say="${esc(vanSp(v).replace(/ – /g,", "))}">${SI} Nghe đánh vần</button></div>`).join("")}</div>`}
+$("#tnG").innerHTML=TONES.map((t,i)=>`<div class="card" data-say="${esc(t[1])}" style="cursor:pointer">${zb("tn",i)}<div class="c1">${esc(t[1])}</div><svg class="tc" viewBox="0 0 60 40" aria-hidden="true"><path d="${t[5]}" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><div class="c2" style="font-size:1.2rem">Thanh ${esc(TN[i])} · ${esc(t[0])}</div><div>${esc(t[3])}</div><div class="en">${esc(t[4])} — ${esc(t[1])} = ${esc(t[2])}</div></div>`).join("");
+$("#csG").innerHTML=CONS.map((c,i)=>`<div class="card">${zb("cs",i)}<div class="c1">${esc(c[0])}</div><div class="vs">đọc: “${esc(c[1])}”</div><div class="ws"><button class="w" data-say="${esc(c[2])}">${esc(c[2])}<small>${esc(c[3])}</small></button></div>${c[4]?`<p class="note">${esc(c[4])}</p>`:""}<button class="spk" data-say="${esc(c[1])}">${SI} Nghe</button></div>`).join("");
+$("#lwG").innerHTML=LWD.map((o,i)=>`<div class="card">${zb("lw",i)}<div class="c1">${esc(o.w)}</div><div class="vs">${esc(o.sp)}</div><div class="en">${esc(o.en)}</div><button class="spk" data-say="${esc(o.sp.replace(/ – /g,", "))}">${SI} Nghe đánh vần</button></div>`).join("");
+document.addEventListener("click",e=>{const s=e.target.closest("[data-say]");if(!s||e.target.closest(".zb")||e.target.closest("#abG,#slG"))return;if(s.closest("#tnG")||s.matches("button"))speak(s.dataset.say)});
+
+/* builder */
+const INITS=[""].concat(CONS.map(c=>c[0]));
+const B={i:"b",g:"a",r:"ao",t:2};
+$("#bI").innerHTML=INITS.map(x=>`<button class="bchip" data-i="${x}">${x?esc(x):"∅"}</button>`).join("");
+$("#bI").firstElementChild.setAttribute("aria-label","Không có âm đầu · no initial");
+$("#bG").innerHTML=VG.map(g=>`<button class="chip" data-g="${g.id}">${esc(g.t)}</button>`).join("");
+$("#bT").innerHTML=TONES.map((t,i)=>`<button class="bchip" data-t="${i}">${esc(t[0])} <small style="font-size:.7rem;font-weight:400">${esc(TN[i])}</small></button>`).join("");
+const rimesOf=id=>VG.find(g=>g.id===id).it.map(x=>x[0]).filter(r=>!/^y./.test(r));
+function renderB(){
+ $$("#bI .bchip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.i===B.i));
+ $$("#bG .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g===B.g));
+ $("#bR").innerHTML=rimesOf(B.g).map(r=>`<button class="bchip" data-r="${esc(r)}" aria-pressed="${r===B.r}">${esc(r)}</button>`).join("");
+ const stop=isStop(B.r);if(stop&&![2,5].includes(B.t))B.t=2;
+ $$("#bT .bchip").forEach(b=>{const t=+b.dataset.t;b.disabled=stop&&![2,5].includes(t);b.setAttribute("aria-pressed",t===B.t)});
+ const o=build(B.i,B.r,B.t);
+ if(o.bad){$("#bO").innerHTML=`<div class="bwarn">${esc(o.bad)}</div>`;return}
+ const m=KN[o.w.toLowerCase()];
+ $("#bO").innerHTML=`${zb("bd",0)}<div class="bf">${esc(o.I||"∅")} + ${esc(o.R)} + ${esc(TN[B.t])}</div><div class="bw">${esc(o.w)}</div><div class="bs">${esc(spellOut(o,B.t))}</div><p class="en" style="margin:.4rem 0 0">${m?esc(o.w)+" = "+esc(m):"Tiếng này không có trong danh sách từ của bài — cứ đọc thử! · Not in this lesson’s word list — just read it."}</p>${o.note?`<div class="bwarn">${esc(o.note)}</div>`:""}${stop?`<div class="bwarn">Vần kết thúc bằng p, t, c, ch chỉ có dấu sắc hoặc nặng. · Rhymes ending in p, t, c, ch only take sắc or nặng.</div>`:""}<div class="qa" style="justify-content:center"><button class="spk" data-say="${esc(o.w)}">${SI} Nghe tiếng</button><button class="spk" data-say="${esc(spellOut(o,B.t).replace(/ – /g,", "))}">${SI} Nghe đánh vần</button></div>`}
+$("#bI").onclick=e=>{const b=e.target.closest("[data-i]");if(b){B.i=b.dataset.i;renderB()}};
+$("#bG").onclick=e=>{const b=e.target.closest("[data-g]");if(b){B.g=b.dataset.g;B.r=rimesOf(B.g)[0];renderB()}};
+$("#bR").onclick=e=>{const b=e.target.closest("[data-r]");if(b){B.r=b.dataset.r;renderB()}};
+$("#bT").onclick=e=>{const b=e.target.closest("[data-t]");if(b&&!b.disabled){B.t=+b.dataset.t;renderB()}};
+
+/* ---------- ZOOM OVERLAY ---------- */
+let ZL=[],ZK=0;
+const zw=(say,inner)=>`<div class="z" data-say="${esc(say)}">${inner}</div>`;
+const BIG={
+ ab:()=>ABV.map(a=>zw(a[1]+". "+a[5],`<div class="z1"><mark class="ab">${esc(a[0])}</mark></div><div class="z2">${esc(a[1])}</div><div class="z3">${esc(a[2])}</div><div class="z4">${mark(a[4])}</div><div class="z5"><b>${esc(a[5])}</b><br><i>${esc(a[6])}</i></div>`)),
+ sl:()=>SLV.map(s=>zw(s[0]+". "+s[4],`<div class="z1" style="font-size:clamp(3rem,12vmin,10rem)"><mark class="sl">${esc(s[0])}</mark></div><div class="z2" style="font-size:clamp(1.6rem,6vmin,4.5rem)">${esc(s[1])}</div><div class="z3">${esc(s[2])}</div><div class="z4">${mark(s[4])}</div><div class="z5"><i>${esc(s[5])}</i></div>`)),
+ ch:()=>CHAT.map(m=>zw(m[2],`<div class="z3">${esc(m[0])}</div><div class="z4" style="font-size:clamp(2rem,7vmin,5rem);font-weight:800">${mark(m[1])}</div><div class="z4">${esc(m[2])}</div><div class="z5"><i>${esc(m[3])}</i></div>`)),
+ vn:()=>curG().it.map(([v,ws])=>zw(vanSp(v).replace(/ – /g,", "),`<div class="z1">${esc(v)}</div><div class="z2">${esc(vanSp(v))}</div><div class="zws">${words(ws).map(([w,en])=>`<span>${esc(w)}<small>${esc(en)}</small></span>`).join("")}</div>`)),
+ tn:()=>TONES.map((t,i)=>zw(t[1],`<div class="z1">${esc(t[1])}</div><svg class="ztc" viewBox="0 0 60 40" aria-hidden="true"><path d="${t[5]}" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><div class="z2">thanh ${esc(TN[i])}</div><div class="z3">${esc(t[3])} · ${esc(t[4])}</div><div class="z5">${esc(t[1])} = ${esc(t[2])}</div>`)),
+ cs:()=>CONS.map(c=>zw(c[1]+". "+c[2],`<div class="z1">${esc(c[0])}</div><div class="z2">“${esc(c[1])}”</div><div class="zws"><span>${esc(c[2])}<small>${esc(c[3])}</small></span></div>${c[4]?`<div class="z5">${esc(c[4])}</div>`:""}`)),
+ lw:()=>LWD.map(o=>zw(o.sp.replace(/ – /g,", "),`<div class="z1">${esc(o.w)}</div><div class="z2" style="font-size:clamp(1.5rem,6vmin,4.5rem)">${esc(o.sp)}</div><div class="z3">${esc(o.en)}</div>`)),
+ bd:()=>{const o=build(B.i,B.r,B.t);return o.bad?[zw("",esc(o.bad))]:[zw(spellOut(o,B.t).replace(/ – /g,", "),`<div class="z3">${esc(o.I||"∅")} + ${esc(o.R)} + ${esc(TN[B.t])}</div><div class="z1">${esc(o.w)}</div><div class="z2" style="font-size:clamp(1.5rem,6vmin,4.5rem)">${esc(spellOut(o,B.t))}</div>`)]},
+ wu:()=>[zw("Mọi người ơi, hôm nay không đi được rồi. Xin lỗi nha!",`<div class="z4" style="font-size:clamp(2.2rem,9vmin,6.5rem);font-weight:800;max-width:18ch">${mark("Mn ơi, hnay k đi đc r. Sr nha!")}</div>`)],
+ fm:()=>[zw("bờ, ao, bao, sắc, báo",`<div class="z1" style="font-size:clamp(2.6rem,11vmin,9rem)">b + ao + ´ = <span style="color:var(--brd)">báo</span></div><div class="z2" style="font-size:clamp(1.6rem,6vmin,4.5rem)">bờ – ao – bao – sắc – báo</div><div class="z3">âm đầu + vần + dấu thanh = tiếng<br>initial + rhyme + tone = syllable</div>`)]
+};
+function openZ(k,i){ZL=BIG[k]();if(!ZL.length)return;ZK=Math.min(i,ZL.length-1);$("#ov").hidden=false;drawZ();$("#ovx").focus()}
+function drawZ(){$("#ovb").innerHTML=ZL[ZK];$("#ovc").textContent=(ZK+1)+" / "+ZL.length;$("#ovp").disabled=ZK===0;$("#ovn").disabled=ZK===ZL.length-1;$("#ovp").style.visibility=$("#ovn").style.visibility=ZL.length>1?"visible":"hidden"}
+const closeZ=()=>{$("#ov").hidden=true};
+$("#ovx").onclick=closeZ;$("#ovp").onclick=()=>{if(ZK>0){ZK--;drawZ()}};$("#ovn").onclick=()=>{if(ZK<ZL.length-1){ZK++;drawZ()}};
+$("#ovs").onclick=()=>{const z=$("#ovb .z");if(z)speak(z.dataset.say)};
+addEventListener("keydown",e=>{if($("#ov").hidden)return;if(e.key==="Escape")closeZ();else if(e.key==="ArrowRight")$("#ovn").click();else if(e.key==="ArrowLeft")$("#ovp").click()});
+document.addEventListener("click",e=>{const b=e.target.closest(".zb");if(b){e.stopPropagation();openZ(b.dataset.z,+b.dataset.i)}});
+
+/* ---------- EXERCISES ---------- */
+const NO=["Nên dùng · OK","Không nên dùng · Not OK"];
+const EX=[
+{t:"Từ viết tắt nghĩa là gì?",s:"1 · Nghĩa",en:"Choose the meaning of the highlighted abbreviation.",qs:[
+{q:"Mai mình [[k]] đi học.",o:[["không",""],["khi","“khi” (when) is always written in full, and “Mai mình khi đi học” makes no sense."],["kết bạn","“kết bạn” (add friend) is shortened to kb — with a b."],["cũng","“cũng” (also) is shortened to cx."]],s:"Mai mình không đi học.",en:"I’m not going to school tomorrow.",why:"k (or ko) is short for “không”: texters keep only the first letter."},
+{q:"Bạn ăn [[j]] chưa?",o:[["gì",""],["giờ","“giờ” (time, o’clock) is written h, as in 8h."],["gặp","“gặp” (to meet) is not shortened to j, and “ăn gặp” makes no sense."],["rồi","“rồi” is shortened to r."]],s:"Bạn ăn gì chưa?",en:"Have you eaten anything yet?",why:"j sounds like “gi”, so people type j for “gì” (what)."},
+{q:"Mình về [[trc]] nha.",o:[["trước",""],["trưa","“trưa” (noon) has no c at the end; trc keeps t-r…c from “trước”."],["trên","“trên” (on, above) ends in n, not c."],["tối","“tối” (evening) has no r and no c."]],s:"Mình về trước nha.",en:"I’m heading home first, OK?",why:"trc keeps the consonants of “trước” (t-r … c) and drops the vowels ươ."},
+{q:"Chào [[mn]], mình là Lan.",o:[["mọi người",""],["muộn","“Chào muộn” makes no sense — after “Chào” you name the people you greet."],["mai nhé","“Chào mai nhé” makes no sense here."]],s:"Chào mọi người, mình là Lan.",en:"Hi everyone, I’m Lan.",why:"mn = the first letters of “mọi” + “người” (everyone)."},
+{q:"Cái áo này [[bn]] tiền?",o:[["bao nhiêu",""],["bạn","bn can mean “bạn”, but “Cái áo này bạn tiền?” makes no sense. Before “tiền” we need a question word."],["bán","“bán” (to sell) is written in full, and the sentence would have no question word."],["bên","“bên” (side) makes no sense here."]],s:"Cái áo này bao nhiêu tiền?",en:"How much is this shirt?",why:"bn = b(ao) n(hiêu). “Bao nhiêu tiền?” = How much does it cost?"},
+{q:"Mình [[cx]] thích phim đó.",o:[["cũng",""],["các","“các” is a plural word (the …s); “Mình các thích” is not grammatical."],["chưa","“chưa” is usually shortened to chx, and “Mình chưa thích” would mean “I don’t like it yet”."],["chỉ","“chỉ” (only) is written in full and has no x."]],s:"Mình cũng thích phim đó.",en:"I like that movie too.",why:"cx comes from Telex typing: “cũng” is typed c-u-n-g-x (x = dấu ngã). Texters keep c + x."}]},
+{t:"Chọn bản viết đầy đủ đúng",s:"2 · Viết lại",en:"Choose the correct full version of the message.",qs:[
+{q:"Tối nay đi ăn [[vs]] mình [[ko]]?",o:[["Tối nay đi ăn với mình không?",""],["Tối nay đi ăn vừa mình không?","vs is “với” (with), not “vừa” (just)."],["Tối nay đi ăn với mình kết bạn?","ko is “không”, the yes/no question word. “Kết bạn” (add friend) is kb."]],s:"Tối nay đi ăn với mình không?",en:"Want to go eat with me tonight?",why:"vs = với, ko = không. “… không?” at the end makes a yes/no question."},
+{q:"Mình tới [[r]], bạn ở đâu [[z]]?",o:[["Mình tới rồi, bạn ở đâu vậy?",""],["Mình tới rồi, bạn ở đâu giờ?","z is “vậy”. “Giờ” (time) is written h."],["Mình tới rất, bạn ở đâu vậy?","r at the end of a clause means “rồi” (already). “Tới rất” makes no sense."]],s:"Mình tới rồi, bạn ở đâu vậy?",en:"I’m here already — where are you?",why:"r = rồi, z = vậy. “Ở đâu vậy?” = Where are you (then)?"},
+{q:"[[Hnay]] [[đt]] mình hết pin, lát [[ns]] sau nha.",o:[["Hôm nay điện thoại mình hết pin, lát nói sau nha.",""],["Hôm nay đi tới mình hết pin, lát nói sau nha.","đt is “điện thoại” (phone). “Đi tới hết pin” makes no sense."],["Hôm nay điện thoại mình hết pin, lát nhắn sau nha.","ns is “nói” (to talk) — Telex n-o-i-s — not “nhắn” (to text)."]],s:"Hôm nay điện thoại mình hết pin, lát nói sau nha.",en:"My phone’s battery died today — let’s talk later, OK?",why:"hnay = hôm nay, đt = điện thoại, ns = nói."},
+{q:"Chúc mừng [[sn]] bạn! [[Tks]] vì đã mời mình.",o:[["Chúc mừng sinh nhật bạn! Cảm ơn vì đã mời mình.",""],["Chúc mừng sáng nay bạn! Cảm ơn vì đã mời mình.","sn is “sinh nhật” (birthday). “Chúc mừng sáng nay bạn” makes no sense."],["Chúc mừng sinh nhật bạn! Xin lỗi vì đã mời mình.","tks means thanks = “cảm ơn”. “Xin lỗi” (sorry) is sr."]],s:"Chúc mừng sinh nhật bạn! Cảm ơn vì đã mời mình.",en:"Happy birthday! Thanks for inviting me.",why:"sn = sinh nhật, tks = cảm ơn (thanks)."}]},
+{t:"Chọn từ lóng phù hợp",s:"3 · Từ lóng",en:"Choose the slang word that fits the situation.",qs:[
+{q:"Mai thi rồi mà mình chưa học gì. ___!",o:[["Toang",""],["Chill","chill means relaxed — the opposite of this stressful situation."],["Mlem","mlem means yummy; it’s for food."],["Xịn xò","xịn xò praises fancy things; it doesn’t fit a problem."]],s:"Mai thi rồi mà mình chưa học gì. Toang!",en:"The exam is tomorrow and I haven’t studied anything. I’m doomed!",why:"toang = ruined, in big trouble — exactly how you feel before an exam you didn’t study for."},
+{q:"Bánh mì này nhìn ___ quá, mua đi!",o:[["mlem",""],["nhọ","nhọ means unlucky; it isn’t used for food."],["cạn lời","cạn lời = speechless; it doesn’t fit “…quá, mua đi!”"],["trẻ trâu","trẻ trâu describes immature behavior, not food."]],s:"Bánh mì này nhìn mlem quá, mua đi!",en:"This bánh mì looks so yummy — let’s buy it!",why:"mlem = yummy, mouth-watering — the right word for tasty-looking food."},
+{q:"Anh ấy cứ khen mắt mình đẹp, chắc đang ___ đó.",o:[["thả thính",""],["sống ảo","sống ảo = posing for social-media photos; it’s not about compliments."],["còn cái nịt","còn cái nịt = lost everything, broke."],["gét gô","gét gô = let’s go!; it doesn’t fit after “đang”."]],s:"Anh ấy cứ khen mắt mình đẹp, chắc đang thả thính đó.",en:"He keeps saying my eyes are beautiful — he must be flirting.",why:"thả thính = to flirt, to drop romantic hints (lit. to throw fishing bait)."},
+{q:"Đi mua sắm cả ngày, giờ mình ___ rồi.",o:[["còn cái nịt",""],["đỉnh của chóp","đỉnh của chóp praises something excellent; it doesn’t describe your money."],["khum","khum = không; “mình khum rồi” makes no sense."],["chill","after spending all day shopping you’re broke, not relaxed."]],s:"Đi mua sắm cả ngày, giờ mình còn cái nịt rồi.",en:"I went shopping all day — now I’m totally broke.",why:"còn cái nịt = only the belt is left: you have lost (spent) everything."},
+{q:"Bạn ấy đến muộn 2 tiếng mà không xin lỗi. Mình ___.",o:[["cạn lời",""],["mlem","mlem is for tasty food."],["lầy","“Mình lầy” would mean “I am silly”, but here you are annoyed at her."],["xịn xò","xịn xò praises fancy things."]],s:"Bạn ấy đến muộn 2 tiếng mà không xin lỗi. Mình cạn lời.",en:"She arrived two hours late and didn’t apologize. I’m speechless.",why:"cạn lời = my words have run dry — I don’t know what to say."},
+{q:"Cuối tuần này mình chỉ muốn nằm nhà nghe nhạc, ___ thôi.",o:[["chill",""],["toang","toang = ruined; nothing bad happens here."],["ét o ét","ét o ét = help!; you aren’t in trouble."],["thả thính","thả thính = flirting; you’re alone at home."]],s:"Cuối tuần này mình chỉ muốn nằm nhà nghe nhạc, chill thôi.",en:"This weekend I just want to stay home, listen to music and chill.",why:"chill = relax, take it easy."}]},
+{t:"Nên hay không nên?",s:"4 · Đúng chỗ",en:"Is it OK to write like this to this person?",fixed:1,qs:[
+{q:"Nhắn cho cô giáo: “Cô ơi, mai em k đi học đc, sr cô.”",a:1,o:[[NO[0],"A teacher is someone you must be polite to. k, đc and the English “sr” sound careless and rude."],[NO[1],""]],s:"Cô ơi, mai em không đi học được. Em xin lỗi cô ạ.",en:"Teacher, I can’t come to class tomorrow. I’m sorry.",why:"With teachers, bosses, customers and older people, write every word in full and add polite words like “ạ”."},
+{q:"Nhắn nhóm bạn thân: “Ae ơi, tối nay đá bóng ko?”",a:0,o:[[NO[0],""],[NO[1],"In a close friends’ group chat abbreviations are normal and friendly; very formal writing would sound distant."]],s:"Anh em ơi, tối nay đá bóng không?",en:"Guys, football tonight?",why:"A friends’ group chat is the perfect place for ae, ko and other abbreviations."},
+{q:"Email xin việc: “Em chào anh chị, em mún ứng tuyển vị trí nhân viên, tks ạ.”",a:1,o:[[NO[0],"A job application is formal writing. “mún” (muốn) and “tks” look unprofessional."],[NO[1],""]],s:"Em chào anh chị, em muốn ứng tuyển vị trí nhân viên. Em cảm ơn ạ.",en:"Hello, I would like to apply for the staff position. Thank you.",why:"Emails, applications, exams and official documents always use full, standard Vietnamese."},
+{q:"Bình luận ảnh của bạn thân trên Facebook: “Ảnh xịn xò quá, sống ảo đỉnh ghê!”",a:0,o:[[NO[0],""],[NO[1],"Commenting on a close friend’s photo is casual and fun — slang like xịn xò and sống ảo fits well."]],s:"Ảnh đẹp quá, chụp ảnh đăng mạng giỏi ghê!",en:"Such a cool photo — you’re great at social-media pics!",why:"Comments between friends are relaxed, so slang sounds natural and warm."},
+{q:"Nhắn cho sếp: “Sếp ơi, mai em tới trc 8h nha.”",a:1,o:[[NO[0],"Your boss is above you at work. trc and “nha” sound too casual; write in full and add “ạ”."],[NO[1],""]],s:"Anh ơi, mai em sẽ đến trước 8 giờ ạ.",en:"Tomorrow I’ll arrive before 8 o’clock.",why:"At work, write in full and politely to people above you. Many Vietnamese call their boss “anh/chị” and add “ạ”."}]},
+{t:"Gõ dạng đầy đủ",s:"5 · Gõ chữ",en:"Type the full form. Use the letter and tone buttons if you have no Vietnamese keyboard.",qs:[
+{ty:1,q:"Mai 8h [[đc]] ko?   →   đc = ?",a:["được"],s:"Mai 8 giờ được không?",en:"Is 8 o’clock tomorrow OK?",why:"đc keeps the first and last letters of “được” (đ … c) and drops ươ."},
+{ty:1,q:"Đi [[vs]] mình nha.   →   vs = ?",a:["với"],s:"Đi với mình nha.",en:"Come with me, OK?",why:"vs comes from Telex typing: “với” is typed v-o-w-i-s, and texters keep v + s."},
+{ty:1,q:"Bạn có [[ny]] chưa?   →   ny = ?",a:["người yêu"],s:"Bạn có người yêu chưa?",en:"Do you have a boyfriend or girlfriend yet?",why:"ny = the first letters of “người” + “yêu” (lover, partner)."},
+{ty:1,q:"[[Hnay]] trời đẹp quá.   →   hnay = ?",a:["hôm nay"],s:"Hôm nay trời đẹp quá.",en:"The weather is so nice today.",why:"hnay keeps h from “hôm” and all of “nay”."},
+{ty:1,q:"Phim đó [[ntn]]?   →   ntn = ?",a:["như thế nào","như thế nào?"],s:"Phim đó như thế nào?",en:"How was that movie?",why:"ntn = n(hư) t(hế) n(ào): the first letters of three words."},
+{ty:1,q:"Sao [[z]]?   →   z = ?",a:["vậy"],s:"Sao vậy?",en:"What’s wrong? / Why?",why:"In southern speech “vậy” sounds like “dậy/yậy”, so texters write z or v."}]},
+{t:"Đọc hiểu tin nhắn",s:"6 · Đọc hiểu",en:"Questions about the group chat in “Tin nhắn”.",qs:[
+{q:"Nhóm bạn hẹn đi đâu?",o:[["Đi cà phê",""],["Đi xem phim","Nobody mentions a movie; Lan writes “đi cà phê chill”."],["Đi đá bóng","Football isn’t in this chat."]],s:"Nhóm bạn hẹn đi cà phê vào thứ Bảy.",en:"The friends plan to go to a café on Saturday.",why:"Lan’s first message: “Mn ơi, cuối tuần này đi cà phê chill ko?”"},
+{q:"Vì sao Tuấn nói “Toang!”?",o:[["Vì sáng thứ Bảy Tuấn phải đi làm",""],["Vì Tuấn bị ốm","Tuấn never says he is sick."],["Vì quán cà phê đóng cửa","The café is new and fancy (xịn xò); nothing says it is closed."]],s:"Tuấn nói “Toang!” vì sáng thứ Bảy anh ấy phải đi làm.",en:"Tuấn says “Toang!” because he has to work on Saturday morning.",why:"“sáng t7 phải lm r” = he has to work Saturday morning, so the plan is ruined for him: toang."},
+{q:"Cuối cùng cả nhóm gặp nhau lúc mấy giờ?",o:[["3 giờ chiều thứ Bảy",""],["8 giờ sáng thứ Bảy","That was Lan’s first plan, but she changed it because Tuấn works in the morning."],["3 giờ sáng thứ Bảy","Lan says “chiều” (afternoon), so 3h here is 3 p.m., not 3 a.m."]],s:"Cả nhóm gặp nhau lúc 3 giờ chiều thứ Bảy.",en:"The group meets at 3 p.m. on Saturday.",why:"Lan asks “chiều đc ko? 3h nhé?” and Tuấn answers “Oki, 3h đc!”"}]},
+{t:"Đánh vần: ghép tiếng",s:"7 · Ghép tiếng",en:"Read the spelling and choose the syllable it makes.",qs:[
+{q:"bờ – ao – bao – sắc – ?",o:[["báo",""],["bào","bào has dấu huyền (`) — the voice goes down, not up."],["bảo","bảo has dấu hỏi, not dấu sắc."],["bạo","bạo has dấu nặng (a dot under a), not dấu sắc."]],s:"Tôi đọc báo mỗi sáng.",en:"I read the newspaper every morning.",why:"Dấu sắc (´) makes the voice go up: bao → báo."},
+{q:"sờ – au – ?",o:[["sau",""],["sao","sao uses the rhyme ao (a – o), not au (a – u)."],["sâu","sâu uses âu (with a hat), not au."],["xau","xau starts with x (xờ), but you read sờ = s."]],s:"Hẹn gặp lại sau nhé!",en:"See you later!",why:"s + au = sau, with no tone mark (thanh ngang)."},
+{q:"nờ – ươc – nươc – sắc – ?",o:[["nước",""],["nược","nược has dấu nặng, not dấu sắc."],["nức","nức has the rhyme ưc — the ơ is missing."],["nướt","nướt ends in t (ươt), not c (ươc)."]],s:"Cho tôi một chai nước.",en:"A bottle of water, please.",why:"n + ươc = nươc, + sắc = nước. The mark goes on ơ."},
+{q:"khờ – ông – ?",o:[["không",""],["khong","khong has o without a hat — the rhyme is ông."],["hông","hông starts with h, but you read khờ = kh."],["khống","khống has dấu sắc; here there is no tone mark."]],s:"Mình không biết.",en:"I don’t know.",why:"kh + ông = không (thanh ngang) — the full form of ko / k!"},
+{q:"thờ – inh – thinh – sắc – ?",o:[["thính",""],["thịnh","thịnh has dấu nặng, not dấu sắc."],["thín","thín has the rhyme in, not inh."],["tính","tính starts with t, not th."]],s:"Anh ấy hay thả thính.",en:"He often flirts.",why:"th + inh + sắc = thính, as in the slang “thả thính”."},
+{q:"gờ – âu – gâu – sắc – ?",o:[["gấu",""],["gầu","gầu has dấu huyền, not dấu sắc."],["gáu","gáu uses au without the hat."],["gấc","gấc ends in c (âc), not u."]],s:"Tối nay mình đi chơi với gấu.",en:"Tonight I’m going out with my partner.",why:"g + âu + sắc = gấu (bear) — slang for boyfriend/girlfriend. The mark goes on â."}]},
+{t:"Đánh vần: tìm vần",s:"8 · Tìm vần",en:"Which rhyme is in the word?",qs:[
+{q:"Từ “rau” (vegetables) có vần gì?",o:[["au",""],["ao","ao would make rao, not rau."],["âu","âu has a hat: râu (beard)."],["ay","ay would make ray."]],s:"Tôi thích ăn rau.",en:"I like eating vegetables.",why:"rau = r + au (a – u – au)."},
+{q:"Từ “tây” (west) có vần gì?",o:[["ây",""],["ay","ay makes tay (hand) — a different word."],["âu","âu would make tâu."],["ai","ai makes tai (ear)."]],s:"Tôi thích món ăn Tây.",en:"I like Western food.",why:"tây = t + ây (â – y – ây). Compare tay (hand) ≠ tây (west)."},
+{q:"Từ “xanh” (blue, green) có vần gì?",o:[["anh",""],["an","an would make xan, without h."],["ang","ang would make xang."],["ach","ach would make xach."]],s:"Áo của tôi màu xanh.",en:"My shirt is blue.",why:"xanh = x + anh (a – nhờ – anh)."},
+{q:"Từ “tiếng” (language) có vần gì?",o:[["iêng",""],["iên","iên ends in n: tiến (to advance)."],["inh","inh would make tính — no ê."],["ang","ang has no i or ê: táng."]],s:"Tôi học tiếng Việt.",en:"I study Vietnamese.",why:"tiếng = t + iêng + sắc (iê – ngờ – iêng)."},
+{q:"Từ “người” (person) có vần gì?",o:[["ươi",""],["ưi","ưi has no ơ: ngửi (to smell)."],["ơi","ơi has no ư: ngời."],["uôi","uôi is u-ô-i: nguôi."]],s:"Mọi người ơi!",en:"Hey everyone!",why:"người = ng + ươi + huyền (ươ – i – ươi)."},
+{q:"Từ “sách” (book) có vần gì?",o:[["ach",""],["ac","ac would make sác."],["anh","anh would make sánh."],["at","at would make sát."]],s:"Đây là sách tiếng Việt.",en:"This is a Vietnamese book.",why:"sách = s + ach + sắc (a – chờ – ach)."}]},
+{t:"Chính tả: c/k, g/gh, ng/ngh",s:"9 · Chính tả",en:"Choose the correct spelling.",qs:[
+{q:"ice cream:",o:[["kem",""],["cem","c is never written before e, ê, i — use k."]],s:"Em thích ăn kem.",en:"I like ice cream.",why:"Before e, ê, i we write k (kem, kê, kim). Before other vowels we write c."},
+{q:"chair:",o:[["ghế",""],["gế","g is never written before e, ê, i — use gh."]],s:"Mời bạn ngồi ghế.",en:"Please have a seat.",why:"Before e, ê, i we write gh (ghế, ghi, ghét)."},
+{q:"to listen:",o:[["nghe",""],["nge","ng is never written before e, ê, i — use ngh."]],s:"Mình đang nghe nhạc.",en:"I’m listening to music.",why:"Before e, ê, i we write ngh (nghe, nghỉ, nghèo)."},
+{q:"fish:",o:[["cá",""],["ká","k is only used before e, ê, i (and y). Before a we write c."]],s:"Mẹ mua cá ở chợ.",en:"Mom buys fish at the market.",why:"Before a, ă, â, o, ô, ơ, u, ư we write c: cá, cô, cơm."},
+{q:"chicken:",o:[["gà",""],["ghà","gh is only used before e, ê, i. Before a we write g."]],s:"Tôi thích ăn cơm gà.",en:"I like chicken rice.",why:"Before a, o, ô, ơ, u, ư we write g: gà, gọi, gửi."},
+{q:"to rest:",o:[["nghỉ",""],["ngỉ","Before i we must write ngh."]],s:"Cuối tuần mình nghỉ ngơi.",en:"I rest at the weekend.",why:"ngh before i: nghỉ. Compare ngủ (to sleep): u is not e, ê, i, so we write ng."}]}
+];
+const VK=["ă","â","đ","ê","ô","ơ","ư"];const VT=[["̀","à","huyền"],["́","á","sắc"],["̉","ả","hỏi"],["̃","ã","ngã"],["̣","ạ","nặng"]];
+let exSet=0;const RES=EX.map(S=>S.qs.map(()=>null));
+const ordr=(n,seed,fixed)=>{const a=[...Array(n).keys()];if(fixed)return a;const r=seed%n;return a.slice(r).concat(a.slice(0,r))};
+$("#exS").innerHTML=EX.map((S,i)=>`<button class="chip" data-x="${i}">${esc(S.s)}</button>`).join("");
+$("#exS").onclick=e=>{const b=e.target.closest("[data-x]");if(b){exSet=+b.dataset.x;renderSet()}};
+function qHTML(si,qi){const q=EX[si].qs[qi],id=`q${si}-${qi}`;let body;
+ if(q.ty)body=`<div class="typ"><input id="${id}-in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ dạng đầy đủ… · Type the full form" aria-label="Câu trả lời · Your answer"><div class="vk">${VK.map(c=>`<button class="k" data-k="${c}">${c}</button>`).join("")}${VT.map(t=>`<button class="k" data-k="${t[0]}" aria-label="Thêm dấu ${t[2]}">${t[1]}<small>${t[2]}</small></button>`).join("")}<button class="k" data-k="⌫" aria-label="Xóa · Delete">⌫</button></div></div>`;
+ else body=`<div class="opts" role="radiogroup">${ordr(q.o.length,si*5+qi*3,EX[si].fixed).map(i=>`<button class="opt" role="radio" aria-checked="false" data-i="${i}">${esc(q.o[i][0])}</button>`).join("")}</div>`;
+ return `<article class="q" id="${id}" data-s="${si}" data-q="${qi}"><div class="qn">Câu ${qi+1}</div><p class="qt">${fmt(q.q)}</p>${body}<div class="qa"><button class="btn chk">Kiểm tra · Check</button></div><div class="fb" hidden></div></article>`}
+function renderSet(){const S=EX[exSet];$$("#exS .chip").forEach(c=>c.setAttribute("aria-pressed",+c.dataset.x===exSet));
+ $("#exB").innerHTML=`<div class="exhead"><div><h3>Bài tập ${exSet+1}. ${esc(S.t)}</h3><p class="en" style="margin:.2rem 0 0">${esc(S.en)}</p></div><div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap"><span class="score" id="score"></span><button class="btn ghost" id="redo">Làm lại · Reset</button></div></div>`+S.qs.map((q,qi)=>qHTML(exSet,qi)).join("")+(exSet<EX.length-1?`<p style="text-align:right"><button class="btn" id="nextSet">Bài tập ${exSet+2} ›</button></p>`:"");
+ score()}
+function score(){const r=RES[exSet],d=r.filter(x=>x!==null).length,ok=r.filter(x=>x).length;const el=$("#score");if(el)el.textContent=`Đúng ${ok}/${r.length}`+(d===r.length?(ok===r.length?" · Tuyệt vời!":" · Làm lại câu sai nhé"):"")}
+const norm=s=>s.normalize("NFC").toLowerCase().trim().replace(/\s+/g," ").replace(/[.!?]+$/,"");
+const bare=s=>norm(s).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d");
+function check(art){const si=+art.dataset.s,qi=+art.dataset.q,q=EX[si].qs[qi],fb=$(".fb",art);let ok,pick,ww;
+ if(q.ty){const v=$("input",art).value;if(!v.trim()){toast("Hãy gõ câu trả lời trước. · Type an answer first.");return}
+  ok=q.a.some(a=>norm(a)===norm(v));pick=v;
+  if(!ok)ww=q.a.some(a=>bare(a)===bare(v))?"You have the right letters, but the vowel or tone marks are missing or wrong. Use the buttons ă â đ ê ô ơ ư and the tone buttons right after the vowel.":`“${v}” is not the full form of this abbreviation.`}
+ else{const sel=$(".opt[aria-checked=true]",art);if(!sel){toast("Hãy chọn một đáp án. · Choose an answer first.");return}
+  const i=+sel.dataset.i,a=q.a||0;ok=i===a;pick=q.o[i][0];ww=q.o[i][1];
+  $$(".opt",art).forEach(o=>{o.classList.remove("right","wrong");if(+o.dataset.i===a&&ok)o.classList.add("right")});if(!ok)sel.classList.add("wrong")}
+ RES[si][qi]=ok;fb.hidden=false;
+ fb.innerHTML=`<div class="fbh ${ok?"ok":"bad"}">${ok?"Đúng rồi! · Correct!":"Chưa đúng · Not quite"}</div>`+
+ (ok?"":`<p><b>Vì sao “${esc(pick)}” chưa đúng · Why this is wrong:</b> ${esc(ww)}</p><p><b>Đáp án đúng · Correct answer:</b> ${esc(q.ty?q.a[0]:q.o[q.a||0][0])}</p>`)+
+ `<p class="ans"><b>Câu đầy đủ · Full sentence:</b> ${esc(q.s)}</p><p><b>English:</b> ${esc(q.en)}</p><p><b>${ok?"Giải thích · Explanation":"Vì sao đáp án này đúng · Why the answer is right"}:</b> ${esc(q.why)}</p><button class="spk" data-say="${esc(q.s)}">${SI} Nghe câu</button>${ok?"":` <button class="spk retry">Thử lại · Try again</button>`}`;
+ score()}
+$("#exB").addEventListener("click",e=>{const t=e.target;const art=t.closest(".q");
+ if(t.closest("#redo")){RES[exSet]=RES[exSet].map(()=>null);renderSet();return}
+ if(t.closest("#nextSet")){exSet++;renderSet();window.scrollTo(0,$("#exB").offsetTop-120);return}
+ if(!art)return;
+ const o=t.closest(".opt");if(o){$$(".opt",art).forEach(x=>{x.setAttribute("aria-checked",x===o);x.classList.remove("right","wrong")});$(".fb",art).hidden=true;return}
+ if(t.closest(".chk")){check(art);return}
+ if(t.closest(".retry")){$(".fb",art).hidden=true;$$(".opt",art).forEach(x=>{x.setAttribute("aria-checked","false");x.classList.remove("right","wrong")});const i=$("input",art);if(i){i.value="";i.focus()}return}
+ const k=t.closest(".k");if(k){const inp=$("input",art),c=k.dataset.k;if(c==="⌫")inp.value=[...inp.value].slice(0,-1).join("");else inp.value=(inp.value+c).normalize("NFC");inp.focus();$(".fb",art).hidden=true}});
+$("#exB").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".typ input")){e.preventDefault();check(e.target.closest(".q"))}});
+
+/* ---------- REVIEW ---------- */
+$("#chalS").onclick=()=>$("#chalM").classList.toggle("on");
+$("#chalC").onclick=()=>{const v=$("#chal").value;if(!v.trim()){toast("Hãy viết tin nhắn trước. · Write your message first.");return}
+ const ab=new Set(),sl=new Set();v.replace(RX,(m,a,b)=>{const k=b.toLowerCase();(TOK[k]==="sl"?sl:ab).add(k);return m});
+ const find=k=>{const a=ABBR.find(x=>x[0].toLowerCase().split(" · ").includes(k));if(a)return a[1];const s=SLANG.find(x=>x[0]===k);return s?s[1]:""};
+ const ok=ab.size>=3&&sl.size>=2;
+ $("#chalR").innerHTML=`<div class="fb"><div class="fbh ${ok?"ok":"bad"}">${ok?"Tuyệt! Bạn đã hoàn thành thử thách. · Challenge complete!":`Bạn dùng ${ab.size}/3 từ viết tắt và ${sl.size}/2 từ lóng. · Keep going!`}</div><div class="found">${[...ab].map(k=>`<span><mark class="ab">${esc(k)}</mark> = ${esc(find(k))}</span>`).join("")}${[...sl].map(k=>`<span><mark class="sl">${esc(k)}</mark> = ${esc(find(k))}</span>`).join("")}</div><p style="font-size:1.2rem">${mark(v)}</p><p class="note">Nhờ giáo viên đọc và sửa thêm nhé. · Ask your teacher to check grammar and meaning too.</p></div>`};
+const CK=store.get("ck",{});$$(".chk input").forEach(i=>{i.checked=!!CK[i.id];i.onchange=()=>{CK[i.id]=i.checked;store.set("ck",CK)}});
+
+/* ---------- BOOT ---------- */
+function boot(d){d=d||{};if(d.ch)$("#chal").value=d.ch;if(typeof d.set==="number")exSet=d.set;if(d.vg&&VG.some(g=>g.id===d.vg)){vg=d.vg;$$("#vG .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.v===vg))}
+ renderV();renderB();renderSet();showSp(d.sp||"van");show(location.hash.slice(1)||d.tab||"khoi-dong");fsLabel()}
+const H=window.claude&&window.claude.hot;
+if(H&&H.snapshot)H.snapshot(()=>({tab:cur,sp:spTab,set:exSet,vg,ch:$("#chal").value}));
+if(H&&H.ready)H.ready(boot);else boot(H&&H.data||{});
+}
+</script>
+</body>
+</html>
